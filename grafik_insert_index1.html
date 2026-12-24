@@ -1,0 +1,3168 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grafik Şablon 2025</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Roboto:wght@300;400;700&family=Open+Sans:wght@300;400;600;700&family=Montserrat:wght@400;600;700;800&family=Lato:wght@300;400;700&family=Oswald:wght@400;600;700&family=Raleway:wght@400;600;700&family=Poppins:wght@300;400;600;700&family=Source+Sans+3:wght@300;400;600;700&family=Nunito:wght@300;400;600;700&family=Ubuntu:wght@300;400;700&family=Playfair+Display:wght@400;700&family=Merriweather:wght@300;400;700&family=PT+Sans:wght@400;700&family=PT+Serif:wght@400;700&family=Noto+Sans:wght@300;400;700&family=Roboto+Condensed:wght@300;400;700&family=Roboto+Slab:wght@300;400;700&family=Roboto+Mono:wght@300;400;700&family=Fira+Sans:wght@300;400;600;700&family=Titillium+Web:wght@300;400;600;700&family=Barlow:wght@300;400;600;700&family=DM+Sans:wght@300;400;600;700&family=Karla:wght@300;400;600;700&family=Mulish:wght@300;400;600;700&family=Quicksand:wght@300;400;600;700&family=Cabin:wght@400;600;700&family=Josefin+Sans:wght@300;400;600;700&family=Exo+2:wght@300;400;600;700&family=Jost:wght@300;400;600;700&family=Work+Sans:wght@300;400;600;700&family=Rubik:wght@300;400;600;700&family=Manrope:wght@300;400;600;700&family=Outfit:wght@300;400;600;700&family=Sora:wght@300;400;600;700&family=Be+Vietnam+Pro:wght@300;400;600;700&family=Plus+Jakarta+Sans:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&family=Lexend:wght@300;400;600;700&family=Libre+Baskerville:wght@400;700&family=EB+Garamond:wght@400;700&family=Cormorant+Garamond:wght@300;400;600;700&family=Lora:wght@400;600;700&family=Crimson+Text:wght@400;600;700&family=Spectral:wght@300;400;600;700&family=Libre+Franklin:wght@300;400;600;700&family=Source+Serif+4:wght@300;400;600;700&family=Arvo:wght@400;700&family=Bitter:wght@300;400;600;700&family=Zilla+Slab:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --accent:#60a5fa;
+  --sb-bg:rgba(10,18,37,0.92);
+  --ctrl-bg:rgba(255,255,255,.08);
+  --ctrl-border:rgba(255,255,255,.15);
+  --section-border:rgba(255,255,255,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#0b1120;min-height:100vh;font-family:'Segoe UI',sans-serif;color:#fff;}
+
+/* ── LAYOUT ── */
+.app{display:flex;height:100vh;overflow:hidden;}
+
+/* ── SIDEBAR ── */
+.sidebar{
+  width:290px;min-width:290px;flex-shrink:0;
+  background:#0f172a;
+  border-right:1px solid #1e293b;
+  display:flex;flex-direction:column;
+  overflow:hidden;z-index:10;
+  position:sticky;top:0;height:100vh;
+}
+.sb-head{
+  padding:12px 14px 10px;
+  border-bottom:1px solid #1e293b;
+  display:flex;align-items:center;gap:8px;
+  background:#0f172a;flex-shrink:0;
+}
+.sb-head h6{font-size:12px;font-weight:700;letter-spacing:.07em;color:#94a3b8;margin:0;flex:1;}
+
+/* tab nav */
+.tab-nav{display:flex;border-bottom:1px solid #1e293b;flex-shrink:0;background:#0f172a;}
+.tab-nav button{
+  flex:1;padding:7px 2px;font-size:8px;font-weight:700;letter-spacing:.05em;
+  text-transform:uppercase;border:none;background:transparent;
+  color:rgba(255,255,255,.3);cursor:pointer;border-bottom:2px solid transparent;
+  transition:color .15s,border-color .15s;
+  display:flex;flex-direction:column;align-items:center;gap:3px;
+}
+.tab-nav button i{font-size:12px;}
+.tab-nav button.active{color:var(--accent);border-bottom-color:var(--accent);}
+.tab-nav button:hover:not(.active){color:rgba(255,255,255,.65);}
+
+.tab-body{flex:1;overflow-y:auto;display:flex;flex-direction:column;padding:6px 8px;gap:6px;}
+.tab-pane{display:none;flex-direction:column;gap:8px;}
+.tab-pane.active{display:flex;}
+
+/* card-style sections */
+.sb-card{
+  background:#1e293b;
+  border:1px solid #334155;
+  border-radius:10px;overflow:hidden;
+}
+.sb-card-head{
+  padding:7px 12px;
+  background:#172033;
+  border-bottom:1px solid #334155;
+  display:flex;align-items:center;gap:6px;
+}
+.sb-card-head small{
+  font-size:9px;font-weight:800;letter-spacing:.12em;
+  text-transform:uppercase;color:#64748b;
+}
+.sb-card-head small i{color:var(--accent);}
+.sb-card-body{padding:5px 8px;display:flex;flex-direction:column;gap:4px;}
+
+/* row inside cards */
+.row{display:flex;align-items:center;gap:3px;margin:0;flex-wrap:nowrap;overflow:hidden;}
+.lbl{font-size:9.5px;font-weight:600;color:#64748b;white-space:nowrap;width:52px;min-width:0;flex-shrink:0;}
+.lbl.w{min-width:0;}
+.val{font-size:9.5px;color:#64748b;width:28px;min-width:0;text-align:right;flex-shrink:0;}
+.flex-fill{flex:1 1 0;min-width:0;overflow:hidden;}
+
+/* divider */
+.sb-hr{height:1px;background:#334155;margin:2px 0;}
+
+/* layout grid */
+.lg{display:grid;grid-template-columns:1fr 1fr;gap:5px;}
+.lb{
+  padding:6px 4px;border:1px solid #334155;border-radius:7px;
+  background:#0f172a;color:#64748b;
+  font-size:9px;cursor:pointer;text-align:center;
+  transition:background .15s,border-color .15s,color .15s;
+  display:flex;flex-direction:column;align-items:center;gap:3px;
+}
+.lb i{font-size:16px;}
+
+/* name-bar konum butonları */
+.nb{
+  padding:5px 4px;border:1px solid #334155;border-radius:7px;
+  background:#0f172a;color:#64748b;
+  font-size:9px;cursor:pointer;text-align:center;
+  transition:background .15s,border-color .15s,color .15s;
+  display:flex;flex-direction:column;align-items:center;gap:3px;
+}
+.nb i{font-size:13px;}
+.nb.active{background:rgba(99,102,241,.2);border-color:#6366f1;color:#a5b4fc;}
+.nb:hover:not(.active){background:rgba(255,255,255,.07);color:#e2e8f0;}
+.lb.active{background:rgba(99,102,241,.2);border-color:#6366f1;color:#a5b4fc;}
+.lb:hover:not(.active){background:rgba(255,255,255,.07);color:#e2e8f0;}
+
+/* icon button group */
+.ibg{display:flex;gap:3px;}
+.ib{
+  width:27px;height:27px;border:1px solid #334155;border-radius:5px;
+  background:#0f172a;color:#64748b;
+  font-size:11px;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  transition:background .15s,color .15s;
+}
+.ib.active{background:rgba(99,102,241,.2);color:#a5b4fc;border-color:#6366f1;}
+.ib:hover:not(.active){background:rgba(255,255,255,.08);color:#e2e8f0;}
+
+/* weight buttons */
+.wb{
+  padding:2px 7px;border:1px solid #334155;border-radius:5px;
+  background:#0f172a;color:#64748b;
+  font-size:10px;cursor:pointer;transition:background .15s,color .15s;
+}
+.wb.active{background:rgba(99,102,241,.2);color:#a5b4fc;border-color:#6366f1;}
+
+/* action buttons */
+.btn{
+  padding:7px 12px;border-radius:8px;font-size:11px;font-weight:600;
+  cursor:pointer;border:none;display:flex;align-items:center;gap:5px;
+  transition:transform .1s,opacity .15s;
+}
+.btn:active{transform:scale(.97);}
+.btn-green{background:linear-gradient(135deg,#22c55e,#15803d);color:#fff;box-shadow:0 3px 10px rgba(34,197,94,.2);}
+.btn-green:hover{opacity:.88;}
+.btn-ghost{background:#1e293b;color:#94a3b8;border:1px solid #334155;}
+.btn-ghost:hover{background:#334155;color:#e2e8f0;}
+.btn-primary2{background:#3b82f6;color:#fff;}
+.btn-primary2:hover{opacity:.88;}
+.btn-danger2{background:#ef4444;color:#fff;}
+.btn-danger2:hover{opacity:.88;}
+
+/* sidebar footer */
+.sb-footer{
+  padding:10px 12px;border-top:1px solid #1e293b;
+  background:#0f172a;flex-shrink:0;
+}
+
+/* form controls */
+select,input[type=number],input[type=text]{min-width:0;max-width:100%;
+  background:#0f172a!important;
+  border:1px solid #334155!important;
+  color:#e2e8f0!important;font-size:11.5px;
+  border-radius:6px!important;padding:4px 7px!important;
+}
+select:focus,input[type=number]:focus,input[type=text]:focus{
+  box-shadow:0 0 0 2px rgba(99,102,241,.25)!important;
+  border-color:#6366f1!important;outline:none;
+}
+select option{background:#1e293b;}
+input[type=range]{accent-color:#6366f1;cursor:pointer;min-width:0;max-width:100%;flex:1 1 0;display:block;}
+input[type=color]{
+  width:28px;height:26px;border:1px solid #334155;
+  border-radius:5px;background:none;cursor:pointer;padding:1px;flex-shrink:0;
+}
+
+/* kayıt listesi */
+.person-item{
+  display:flex;align-items:center;gap:6px;padding:6px 8px;
+  border-radius:7px;border:1px solid #334155;background:#0f172a;
+  cursor:pointer;transition:border-color .15s,background .15s;
+}
+.person-item:hover{background:rgba(99,102,241,.1);border-color:#6366f1;}
+.person-item .pi-text{flex:1;min-width:0;}
+.person-item .pi-name{font-size:11px;font-weight:700;color:#e2e8f0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.person-item .pi-title{font-size:9.5px;color:#64748b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.person-item .pi-del{
+  width:22px;height:22px;border-radius:5px;border:none;
+  background:rgba(239,68,68,.15);color:#f87171;font-size:10px;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.person-item .pi-del:hover{background:rgba(239,68,68,.3);}
+.pi-empty{color:#475569;font-size:10.5px;text-align:center;padding:10px 0;}
+
+/* ── CANVAS AREA ── */
+.canvas-area{
+  flex:1;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  padding:16px;overflow:hidden;background:transparent;
+}
+.bg-wrap{width:100%;height:100%;display:flex;align-items:center;justify-content:center;}
+.bg-wrap{overflow:visible;}
+/* Sahne sabit tasarım boyutunda (örn. 1920x1080) çizilir, ekrana sığması için JS ile scale edilir */
+.bg-aspect{width:1920px;height:1080px;flex:none;position:relative;transform-origin:0 0;}
+.bg-frame{
+  position:absolute;inset:0;border-radius:16px;overflow:hidden;
+  background:radial-gradient(ellipse at 30% 40%, #1e3a5f 0%, #0b1728 55%, #070d1a 100%);
+  box-shadow:0 0 0 1px rgba(255,255,255,.05), 0 32px 80px rgba(0,0,0,.75);
+  display:flex;align-items:center;justify-content:center;
+  padding:255px 255px 265px 255px;transition:padding .25s;
+}
+#bgVideo{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;pointer-events:none;display:none;
+}
+#bgImgLayer{
+  position:absolute;inset:0;
+  background-size:cover;background-position:center;background-repeat:no-repeat;
+  pointer-events:none;
+}
+.bg-frame::after{
+  content:'';position:absolute;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,.45) 100%);
+}
+.card-wrap{position:relative;z-index:1;width:100%;min-width:0;cursor:default;}
+.bg-frame.has-bgmedia{cursor:grab;}
+.bg-frame.bg-grabbing{cursor:grabbing;}
+.bg-ctrl-btn{flex:1;padding:6px 0;border-radius:7px;border:1px solid #334155;background:#1e293b;color:#cbd5e1;font-size:12px;cursor:pointer;}
+.bg-ctrl-btn:hover{background:#334155;color:#fff;}
+.bg-ctrl-btn.active{background:#2563eb;border-color:#2563eb;color:#fff;}
+.card-aspect{position:relative;width:100%;padding-top:56.25%;transition:padding-top .3s;}
+
+/* ── CARD ── */
+.card-inner{
+  position:absolute;inset:0;display:flex;
+  border-radius:14px;overflow:hidden;
+  box-shadow:0 24px 70px rgba(0,0,0,.7);
+}
+.name-bar-wrap.pos-top-left,.name-bar-wrap.pos-top-right{overflow:visible;}
+.card-inner.photo-right{flex-direction:row-reverse;}
+.card-inner.photo-top{flex-direction:column;}
+.card-inner.photo-bottom{flex-direction:column-reverse;}
+.card-inner.photo-top .photo-panel,
+.card-inner.photo-bottom .photo-panel{width:100%;height:55%;}
+.card-inner.photo-top .content-panel,
+.card-inner.photo-bottom .content-panel{height:45%;}
+.card-inner.photo-right .name-bar-wrap{justify-content:flex-end;}
+
+/* photo panel */
+.photo-panel{
+  position:relative;width:42%;flex-shrink:0;overflow:hidden;
+  background:#1a1a2e;cursor:grab;user-select:none;transition:width .3s;
+}
+.photo-panel.grabbing{cursor:grabbing;}
+#photoImg,#photoVideo{position:absolute;transform-origin:0 0;display:none;pointer-events:none;will-change:transform;max-width:none;}
+#photoTint{position:absolute;inset:0;pointer-events:none;z-index:2;opacity:0;}
+
+/* photo overlay */
+.photo-overlay{
+  position:absolute;inset:0;z-index:5;
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;
+  transition:background .2s,opacity .2s;pointer-events:none;
+}
+.photo-panel.empty .photo-overlay{background:rgba(0,0,0,.5);opacity:1;}
+.photo-panel.has-img .photo-overlay{opacity:0;}
+.photo-panel.has-img:hover .photo-overlay{background:rgba(0,0,0,.38);opacity:1;}
+.photo-panel.drag-over .photo-overlay{background:rgba(0,0,0,.6);opacity:1;}
+.photo-panel.drag-over{outline:2px dashed rgba(255,255,255,.6);outline-offset:-3px;}
+.ov-label{color:#fff;font-size:12px;font-weight:600;text-align:center;line-height:1.6;}
+
+/* photo controls */
+.photo-controls{
+  position:absolute;bottom:8px;right:8px;z-index:10;
+  display:flex;flex-direction:column;gap:3px;
+  opacity:0;pointer-events:none;transition:opacity .2s;
+}
+.photo-panel.empty .photo-controls{opacity:.9;pointer-events:all;}
+.photo-panel.has-img .photo-controls{pointer-events:all;}
+.photo-panel.has-img:hover .photo-controls,
+.photo-controls:hover{opacity:1;}
+.pc-btn{
+  width:28px;height:28px;border:none;border-radius:6px;
+  background:rgba(0,0,0,.62);color:#fff;font-size:12px;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;
+  backdrop-filter:blur(6px);transition:background .15s;
+}
+.pc-btn:hover{background:rgba(0,0,0,.85);}
+.pc-btn.active{background:rgba(56,139,253,.48);color:#7dd3fc;}
+.pc-sep{height:1px;background:rgba(255,255,255,.14);margin:1px 3px;}
+.pc-camera{background:rgba(96,165,250,.22);color:#93c5fd;border:1px solid rgba(96,165,250,.35);}
+
+/* content panel */
+.content-panel{
+  flex:1;position:relative;display:flex;flex-direction:column;justify-content:flex-end;overflow:visible;
+}
+
+/* quote area */
+.quote-area{
+  position:absolute;top:0;left:0;right:0;
+  bottom:clamp(44px,9%,96px);
+  padding:30px;
+  display:flex;
+  align-items:center;
+  transition:top .25s,bottom .25s;
+}
+.content-panel.namebar-bottom .quote-area{
+  top:0;
+  bottom:clamp(44px,9%,96px);
+}
+.content-panel.namebar-top .quote-area{
+  top:clamp(44px,9%,96px);
+  bottom:0;
+}
+#quoteText{
+  color:#fff;line-height:1.65;font-weight:400;
+  outline:none;width:100%;
+  text-shadow:0 1px 3px rgba(0,0,0,.22);
+  cursor:text;white-space:pre-wrap;word-break:break-word;
+}
+#quoteText:empty::before{content:attr(data-ph);color:rgba(255,255,255,.5);font-style:italic;pointer-events:none;font-size:0.7em;}
+
+/* name bar */
+.name-bar-wrap{position:absolute;bottom:0;left:0;z-index:3;display:flex;transition:all .25s;}
+.name-bar-wrap.pos-bottom-left  {bottom:0;left:0;right:auto;top:auto;align-items:flex-end;justify-content:flex-start;}
+.name-bar-wrap.pos-bottom-right {bottom:0;right:0;left:auto;top:auto;align-items:flex-end;justify-content:flex-end;}
+.name-bar-wrap.pos-top-left     {top:0;left:0;bottom:auto;right:auto;align-items:flex-start;justify-content:flex-start;}
+.name-bar-wrap.pos-top-right    {top:0;right:0;bottom:auto;left:auto;align-items:flex-start;justify-content:flex-end;}
+.name-bar{
+  display:block;
+  padding:14px 32px;
+  border-radius:0 var(--bar-r,36px) 0 0;
+  min-width:48%;max-width:100%;width:fit-content;
+  transition:border-radius .2s;
+}
+.name-bar-wrap.pos-bottom-left  .name-bar{border-radius:0 var(--bar-r,36px) 0 0;}
+.name-bar-wrap.pos-bottom-right .name-bar{border-radius:var(--bar-r,36px) 0 0 0;}
+.name-bar-wrap.pos-top-left     .name-bar{border-radius:0 0 var(--bar-r,36px) 0;}
+.name-bar-wrap.pos-top-right    .name-bar{border-radius:0 0 0 var(--bar-r,36px);}
+#nameField{
+  color:#fff;font-weight:800;letter-spacing:0;text-transform:uppercase;line-height:1.15;
+  outline:none;display:block;cursor:text;white-space:normal;word-break:break-word;
+}
+#nameField:empty::before{content:attr(data-ph);color:rgba(255,255,255,.38);font-style:italic;pointer-events:none;font-size:0.65em;font-weight:400;letter-spacing:0;text-transform:none;}
+#titleField{
+  color:rgba(255,255,255,.86);font-weight:400;letter-spacing:.03em;line-height:1.15;
+  outline:none;display:block;margin-top:0;cursor:text;white-space:normal;word-break:break-word;
+}
+#titleField:empty::before{content:attr(data-ph);color:rgba(255,255,255,.32);font-style:italic;pointer-events:none;font-size:0.7em;}
+#nameField:focus,#titleField:focus{background:rgba(255,255,255,.07);border-radius:3px;}
+
+/* quote-bg zemin overlay */
+.quote-bg{
+  position:absolute;top:0;left:0;right:0;
+  bottom:clamp(44px,9%,96px);
+  pointer-events:none;z-index:1;
+  background:rgba(0,0,0,0);transition:background .2s;
+}
+.content-panel.namebar-top .quote-bg{
+  top:clamp(44px,9%,96px);
+  bottom:0;
+}
+#quoteText{position:relative;z-index:1;}
+/* Ad/ünvan barı kapalıyken ana metin alanı tüm paneli kaplasın */
+.content-panel.no-namebar .quote-area,
+.content-panel.no-namebar .quote-bg{top:0;bottom:0;}
+
+/* bar-bg */
+.bar-bg{
+  position:absolute;inset:0;border-radius:inherit;
+  pointer-events:none;z-index:0;
+}
+.name-bar{position:relative;background:transparent !important;}
+#nameField,#titleField{position:relative;z-index:1;}
+/* logo */
+#logoArea{position:absolute;top:10px;right:12px;z-index:8;display:none;cursor:pointer;}
+#logoArea img{object-fit:contain;display:none;}
+#logoArea .logo-ph{
+  border:2px dashed rgba(255,255,255,.28);border-radius:7px;
+  display:flex;align-items:center;justify-content:center;
+}
+
+/* export overlay */
+#exportOverlay{
+  display:none;position:fixed;inset:0;z-index:9999;
+  background:rgba(0,0,0,.8);
+  align-items:center;justify-content:center;flex-direction:column;gap:12px;
+}
+#exportOverlay.on{display:flex;}
+
+
+/* ── RIGHT SIDEBAR (Kişi Kayıtları) ── */
+.right-panel{
+  width:270px;flex-shrink:0;
+  background:#0f172a;
+  border-left:1px solid #1e293b;
+  display:flex;flex-direction:column;
+  overflow:hidden;z-index:10;
+}
+.rp-head{
+  padding:11px 13px 9px;
+  border-bottom:1px solid #1e293b;
+  background:#0f172a;flex-shrink:0;
+  display:flex;align-items:center;gap:7px;
+}
+.rp-head h6{font-size:11.5px;font-weight:700;letter-spacing:.06em;color:#94a3b8;margin:0;flex:1;}
+.rp-count{font-size:10px;color:#475569;font-weight:600;}
+.rp-tools{
+  padding:8px 10px;border-bottom:1px solid #1e293b;
+  display:flex;flex-direction:column;gap:6px;flex-shrink:0;
+}
+.rp-search{
+  width:100%;background:#1e293b!important;
+  border:1px solid #334155!important;color:#e2e8f0!important;
+  border-radius:7px!important;padding:5px 9px 5px 30px!important;
+  font-size:11px;outline:none;
+}
+.rp-search:focus{border-color:#6366f1!important;box-shadow:0 0 0 2px rgba(99,102,241,.2)!important;}
+.search-wrap{position:relative;}
+.search-wrap i{position:absolute;left:9px;top:50%;transform:translateY(-50%);color:#475569;font-size:10px;}
+.rp-btn-row{display:flex;gap:5px;}
+.rp-btn{
+  flex:1;padding:5px 6px;border-radius:6px;border:none;
+  font-size:10px;font-weight:600;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;gap:4px;
+  transition:opacity .15s;
+}
+.rp-btn:hover{opacity:.82;}
+.rp-btn-save{background:#6366f1;color:#fff;}
+.rp-btn-exp{background:#0f766e;color:#fff;}
+.rp-btn-imp{background:#334155;color:#94a3b8;}
+
+.rp-list{flex:1;overflow-y:auto;padding:6px 8px;display:flex;flex-direction:column;gap:5px;}
+.rp-list::-webkit-scrollbar{width:3px;}
+.rp-list::-webkit-scrollbar-thumb{background:#334155;border-radius:4px;}
+
+/* Kişi kartı */
+.pk{
+  border:1px solid #334155;border-radius:9px;
+  background:#1e293b;overflow:hidden;
+  transition:border-color .15s;
+}
+.pk:hover{border-color:#6366f1;}
+.pk-top{
+  display:flex;align-items:center;gap:6px;
+  padding:7px 8px 5px;
+}
+.pk-avatar{
+  width:30px;height:30px;border-radius:50%;
+  background:linear-gradient(135deg,#6366f1,#8b5cf6);
+  display:flex;align-items:center;justify-content:center;
+  font-size:11px;font-weight:800;color:#fff;flex-shrink:0;letter-spacing:0;
+}
+.pk-name-area{flex:1;min-width:0;}
+.pk-name{font-size:11.5px;font-weight:700;color:#e2e8f0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.pk-actions{display:flex;gap:3px;flex-shrink:0;}
+.pk-ico{
+  width:22px;height:22px;border-radius:5px;border:none;
+  font-size:10px;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  transition:background .12s;
+}
+.pk-ico-edit{background:rgba(99,102,241,.15);color:#818cf8;}
+.pk-ico-edit:hover{background:rgba(99,102,241,.35);}
+.pk-ico-del{background:rgba(239,68,68,.12);color:#f87171;}
+.pk-ico-del:hover{background:rgba(239,68,68,.3);}
+
+/* Ünvan satırları */
+.pk-titles{padding:0 8px 7px;display:flex;flex-direction:column;gap:3px;}
+.pk-title-row{
+  display:flex;align-items:center;gap:5px;
+  padding:4px 7px;border-radius:6px;border:1px solid #334155;
+  cursor:pointer;background:#0f172a;
+  transition:border-color .15s,background .15s;
+}
+.pk-title-row:hover{border-color:#6366f1;background:rgba(99,102,241,.1);}
+.pk-title-row .pt-label{
+  font-size:9px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:#475569;min-width:12px;
+}
+.pk-title-row .pt-text{font-size:10.5px;color:#94a3b8;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.pk-title-row .pt-load{
+  width:18px;height:18px;border-radius:4px;border:none;font-size:9px;
+  background:rgba(99,102,241,.2);color:#818cf8;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+
+/* Edit modu */
+.pk.editing .pk-top{background:rgba(99,102,241,.08);}
+.pk-edit-form{padding:6px 8px 8px;display:flex;flex-direction:column;gap:5px;}
+.pk-input{
+  width:100%;background:#0f172a!important;
+  border:1px solid #334155!important;color:#e2e8f0!important;
+  border-radius:6px!important;padding:4px 7px!important;font-size:11px;
+}
+.pk-input:focus{border-color:#6366f1!important;outline:none;}
+.pk-edit-btns{display:flex;gap:5px;}
+.pk-edit-save{flex:1;padding:4px;border-radius:6px;border:none;background:#6366f1;color:#fff;font-size:10.5px;font-weight:600;cursor:pointer;}
+.pk-edit-cancel{flex:1;padding:4px;border-radius:6px;border:none;background:#334155;color:#94a3b8;font-size:10.5px;cursor:pointer;}
+
+.rp-empty{color:#475569;font-size:11px;text-align:center;padding:24px 12px;line-height:1.8;}
+
+/* pk-meta, pt-badge, boş ünvan */
+.pk-name-wrap{flex:1;min-width:0;}
+.pk-meta{font-size:9px;color:#475569;margin-top:1px;}
+.pt-badge{
+  font-size:8.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  color:#fff;background:#334155;border-radius:4px;
+  padding:1px 5px;flex-shrink:0;
+}
+.pk-title-empty{opacity:.5;cursor:default;}
+.pt-text-empty{font-size:10px;color:#475569;font-style:italic;flex:1;}
+.pt-load-add{background:rgba(34,197,94,.15)!important;color:#4ade80!important;}
+.pt-load-add:hover{background:rgba(34,197,94,.3)!important;}
+
+/* Modal input focus */
+#pkModalName:focus,#pkModalT1:focus,#pkModalT2:focus{
+  border-color:#6366f1!important;
+  box-shadow:0 0 0 2px rgba(99,102,241,.2);
+  outline:none;
+}
+
+/* Kaydet butonu hızlı geri bildirim */
+.rp-btn-save.saved{background:#15803d;}
+
+::-webkit-scrollbar{width:4px;}
+::-webkit-scrollbar-track{background:transparent;}
+::-webkit-scrollbar-thumb{background:rgba(255,255,255,.1);border-radius:4px;}
+
+/* ── HELP TOPIC BUTTONS ── */
+.help-topic-btn{
+  width:100%;text-align:left;padding:7px 10px;
+  background:transparent;border:none;color:#475569;
+  font-size:11px;font-weight:600;cursor:pointer;border-radius:7px;
+  display:flex;align-items:center;gap:9px;
+  transition:background .12s,color .12s;
+}
+.help-topic-btn i{width:13px;text-align:center;font-size:11px;}
+.help-topic-btn:hover{background:rgba(255,255,255,.05);color:#cbd5e1;}
+.help-topic-btn.active{background:rgba(99,102,241,.18);color:#a5b4fc;}
+.help-topic-btn.active i{color:#818cf8;}
+
+/* ── HELP OVERLAY ── */
+#helpOverlay{
+  display:none;
+  position:absolute;inset:0;z-index:100;
+  background:#080f1e;
+  flex-direction:column;
+  animation:hSlideIn .22s ease;
+  overflow:hidden;
+}
+#helpOverlay.on{display:flex;}
+@keyframes hSlideIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+
+.ho-topbar{
+  display:flex;align-items:center;gap:10px;
+  padding:13px 18px 11px;
+  background:#0d1526;
+  border-bottom:1px solid #1e293b;
+  flex-shrink:0;
+}
+.ho-topbar h4{font-size:13px;font-weight:800;color:#e2e8f0;margin:0;flex:1;}
+.ho-close{
+  width:28px;height:28px;border-radius:7px;border:none;
+  background:#1e293b;color:#64748b;cursor:pointer;font-size:13px;
+  display:flex;align-items:center;justify-content:center;
+  transition:background .12s,color .12s;
+}
+.ho-close:hover{background:#334155;color:#e2e8f0;}
+
+.ho-body{
+  flex:1;overflow-y:auto;
+  padding:20px 20px 28px;
+  display:flex;flex-direction:column;
+  gap:16px;
+}
+.ho-body::-webkit-scrollbar{width:3px;}
+.ho-body::-webkit-scrollbar-thumb{background:#334155;border-radius:4px;}
+
+/* Section başlığı */
+.hs-title{
+  display:flex;align-items:center;gap:8px;margin-bottom:10px;
+}
+.hs-title-icon{
+  width:32px;height:32px;border-radius:9px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;flex-shrink:0;
+}
+.hs-title h3{font-size:14px;font-weight:800;color:#e2e8f0;margin:0;}
+.hs-title p{font-size:10px;color:#475569;margin:1px 0 0;}
+
+/* Tip kartı */
+.h-tip{
+  display:flex;gap:10px;align-items:flex-start;
+  background:#111827;border:1px solid #1e293b;border-radius:10px;
+  padding:10px 12px;margin-bottom:6px;
+}
+.h-tip-ic{
+  width:28px;height:28px;border-radius:7px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;font-size:12px;
+  margin-top:1px;
+}
+.ic-blue  {background:rgba(99,102,241,.18);color:#818cf8;}
+.ic-green {background:rgba(34,197,94,.14);color:#4ade80;}
+.ic-yellow{background:rgba(234,179,8,.14);color:#facc15;}
+.ic-red   {background:rgba(239,68,68,.14);color:#f87171;}
+.ic-purple{background:rgba(168,85,247,.14);color:#c084fc;}
+.ic-cyan  {background:rgba(6,182,212,.14);color:#22d3ee;}
+.ic-orange{background:rgba(249,115,22,.14);color:#fb923c;}
+
+.h-tip-txt b{font-size:11px;color:#e2e8f0;display:block;margin-bottom:3px;}
+.h-tip-txt span{font-size:10px;color:#64748b;line-height:1.65;display:block;}
+
+/* Adım kartı */
+.h-steps{display:flex;flex-direction:column;gap:0;}
+.h-step{
+  display:flex;gap:10px;align-items:flex-start;
+  padding:8px 0;border-bottom:1px solid #1e293b;
+}
+.h-step:last-child{border-bottom:none;}
+.h-step-num{
+  width:20px;height:20px;border-radius:50%;
+  background:rgba(99,102,241,.25);color:#818cf8;
+  font-size:10px;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;margin-top:1px;
+}
+.h-step-txt b{font-size:10.5px;color:#cbd5e1;display:block;}
+.h-step-txt span{font-size:9.5px;color:#64748b;line-height:1.6;}
+
+/* Highlight kutusu */
+.h-highlight{
+  background:rgba(99,102,241,.1);border:1px solid rgba(99,102,241,.25);
+  border-radius:9px;padding:10px 12px;
+  display:flex;gap:9px;align-items:flex-start;
+}
+.h-highlight i{color:#818cf8;font-size:13px;margin-top:1px;flex-shrink:0;}
+.h-highlight p{font-size:10px;color:#94a3b8;line-height:1.65;margin:0;}
+</style>
+</head>
+<body>
+
+<div id="exportOverlay">
+  <div class="spinner-border text-success" style="width:2.8rem;height:2.8rem;border-width:.28em;" role="status"></div>
+  <span id="exportMsg" style="font-size:14px;font-weight:600;">Görsel oluşturuluyor…</span>
+  <button id="exportCancel" onclick="cancelVideoExport()" style="display:none;padding:7px 22px;border-radius:8px;border:1px solid #475569;background:#1e293b;color:#e2e8f0;font-size:12px;font-weight:600;cursor:pointer;">İptal</button>
+</div>
+
+<div class="app">
+
+<div class="sidebar">
+  <div class="sb-head">
+    <i class="fa-solid fa-sliders" style="color:#6366f1"></i>
+    <h6>Grafik Kontrolleri</h6>
+    <button onclick="resetSettings()" title="Tüm ayarları varsayılan değerlere döndür" style="padding:4px 9px;border-radius:7px;border:1px solid #334155;background:#1e293b;color:#cbd5e1;font-size:10.5px;font-weight:600;cursor:pointer;white-space:nowrap;"><i class="fa-solid fa-rotate-left"></i> Ayarları Sıfırla</button>
+  </div>
+
+  <div class="tab-nav">
+    <button class="active" onclick="switchTab('layout',this)"><i class="fa-solid fa-table-columns"></i>Düzen</button>
+    <button onclick="switchTab('photo',this)"><i class="fa-solid fa-image"></i>Fotoğraf</button>
+    <button onclick="switchTab('text',this)"><i class="fa-solid fa-font"></i>Metin</button>
+    <button onclick="switchTab('colors',this)"><i class="fa-solid fa-palette"></i>Renkler</button>
+    <button onclick="switchTab('export',this)"><i class="fa-solid fa-download"></i>Aktar</button>
+    <button onclick="switchTab('help',this)"><i class="fa-solid fa-circle-question"></i>Yardım</button>
+  </div>
+
+  <div class="tab-body">
+
+    <div class="tab-pane active" id="tab-layout">
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-table-columns"></i> Yerleşim Düzeni</small></div>
+        <div class="sb-card-body">
+          <div class="lg">
+            <button class="lb" onclick="setLayout('photo-top',this)"><i class="fa-solid fa-table-rows"></i>Fotoğraf Üst</button>
+            <button class="lb" onclick="setLayout('photo-bottom',this)"><i class="fa-solid fa-table-rows fa-flip-vertical"></i>Fotoğraf Alt</button>
+            <button class="lb active" onclick="setLayout('photo-left',this)"><i class="fa-solid fa-table-columns"></i>Fotoğraf Sol</button>
+            <button class="lb" onclick="setLayout('photo-right',this)"><i class="fa-solid fa-table-columns fa-flip-horizontal"></i>Fotoğraf Sağ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-id-card"></i> Ad / Ünvan Konumu</small></div>
+        <div class="sb-card-body">
+          <div class="lg">
+            <button class="nb" id="nb-tl" onclick="setNamePos('top-left',this)"><i class="fa-solid fa-arrow-up-left"></i>Sol Üst</button>
+            <button class="nb" id="nb-tr" onclick="setNamePos('top-right',this)"><i class="fa-solid fa-arrow-up-right"></i>Sağ Üst</button>
+            <button class="nb active" id="nb-bl" onclick="setNamePos('bottom-left',this)"><i class="fa-solid fa-arrow-down-left"></i>Sol Alt</button>
+            <button class="nb" id="nb-br" onclick="setNamePos('bottom-right',this)"><i class="fa-solid fa-arrow-down-right"></i>Sağ Alt</button>
+          </div>
+          <div class="sb-hr"></div>
+          <div class="row">
+            <span class="lbl">Ünvan</span>
+            <div class="form-check form-switch ms-1"><input class="form-check-input" type="checkbox" id="cbShowTitle" checked onchange="toggleTitleField(this.checked)"></div>
+            <span style="font-size:9px;color:#475569;">Ünvan alanını göster</span>
+          </div>
+          <div class="row">
+            <span class="lbl">Bar</span>
+            <div class="form-check form-switch ms-1"><input class="form-check-input" type="checkbox" id="cbShowNameBar" checked onchange="toggleNameBar(this.checked)"></div>
+            <span style="font-size:9px;color:#475569;">Ad/Ünvan barını göster</span>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-expand"></i> Kart Marjini</small></div>
+        <div class="sb-card-body">
+          <div class="row">
+            <span class="lbl">Bağlı</span>
+            <div class="form-check form-switch ms-1"><input class="form-check-input" type="checkbox" id="cbMarginLink" checked onchange="syncMargins('all')"></div>
+            <span style="font-size:9px;color:#475569;">Tüm kenarlar eşit</span>
+          </div>
+          <div class="row"><span class="lbl">↑ Üst</span><input type="range" class="flex-fill" id="slMTop" min="0" max="400" value="255" oninput="syncMargins('top')"><span class="val" id="mTopVal">255px</span></div>
+          <div class="row"><span class="lbl">→ Sağ</span><input type="range" class="flex-fill" id="slMRight" min="0" max="400" value="255" oninput="syncMargins('right')"><span class="val" id="mRightVal">255px</span></div>
+          <div class="row"><span class="lbl">↓ Alt</span><input type="range" class="flex-fill" id="slMBottom" min="0" max="400" value="265" oninput="syncMargins('bottom')"><span class="val" id="mBottomVal">265px</span></div>
+          <div class="row"><span class="lbl">← Sol</span><input type="range" class="flex-fill" id="slMLeft" min="0" max="400" value="255" oninput="syncMargins('left')"><span class="val" id="mLeftVal">255px</span></div>
+        </div>
+      </div>
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-sliders"></i> Boyut &amp; Köşe</small></div>
+        <div class="sb-card-body">
+          <div class="row"><span class="lbl">Foto Gen.</span><input type="range" class="flex-fill" id="slPhotoW" min="20" max="70" value="42" oninput="setPhotoW(this.value)"><span class="val" id="photoWVal">42%</span></div>
+          <div class="sb-hr"></div>
+          <div class="row"><span class="lbl">Kart Köşe</span><input type="range" class="flex-fill" id="slCardR" min="0" max="32" value="14" oninput="setCardR(this.value)"><span class="val" id="cardRVal">14px</span></div>
+          <div class="row"><span class="lbl">Bar Köşe</span><input type="range" class="flex-fill" id="slBarR" min="0" max="60" value="28" oninput="setBarR(this.value)"><span class="val" id="barRVal">28px</span></div>
+        </div>
+      </div>
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-panorama"></i> Arka Plan Görseli / Video</small></div>
+        <div class="sb-card-body">
+          <button class="btn btn-ghost w-100" style="justify-content:center;" onclick="$('bgImgInput').click()">
+            <i class="fa-solid fa-image"></i> Arka Plan Seç / Değiştir
+          </button>
+          <input type="file" id="bgImgInput" accept="image/*" style="display:none">
+          <button class="btn btn-ghost w-100" style="justify-content:center;" onclick="$('bgVidInput').click()">
+            <i class="fa-solid fa-film"></i> Arka Plan Video Seç
+          </button>
+          <input type="file" id="bgVidInput" accept="video/*" style="display:none">
+          <button class="btn w-100" id="bgClearRow" style="display:none;justify-content:center;background:rgba(239,68,68,.15);color:#f87171;border:1px solid rgba(239,68,68,.3);" onclick="clearBgImg()">
+            <i class="fa-solid fa-trash"></i> Arka Planı Kaldır
+          </button>
+          <div class="row" id="bgFitRow" style="display:none">
+            <span class="lbl">Yerleşim</span>
+            <select class="flex-fill" id="selBgFit" onchange="applyBgStyle()">
+              <option value="cover">Cover (Doldur)</option>
+              <option value="contain">Contain (Sığdır)</option>
+              <option value="fill">Esnet</option>
+            </select>
+          </div>
+          <div id="bgCtrlRow" style="display:none;flex-direction:column;gap:5px;">
+            <div style="display:flex;gap:5px;">
+              <button class="bg-ctrl-btn" id="bgBtnIn"    title="Büyüt"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+              <button class="bg-ctrl-btn" id="bgBtnOut"   title="Küçült"><i class="fa-solid fa-magnifying-glass-minus"></i></button>
+              <button class="bg-ctrl-btn" id="bgBtnFH"    title="Yatay Çevir"><i class="fa-solid fa-left-right"></i></button>
+              <button class="bg-ctrl-btn" id="bgBtnFV"    title="Dikey Çevir"><i class="fa-solid fa-up-down"></i></button>
+              <button class="bg-ctrl-btn" id="bgBtnFit"   title="Sığdır (kaydırma ve zoom'u sıfırla)"><i class="fa-solid fa-expand"></i></button>
+              <button class="bg-ctrl-btn" id="bgBtnReset" title="Tümünü sıfırla"><i class="fa-solid fa-rotate-left"></i></button>
+            </div>
+            <div style="font-size:9.5px;color:#64748b;line-height:1.5;">Fareyle sahnenin kart dışındaki boş alanından sürükleyerek kaydır, tekerlekle zoom yap.</div>
+          </div>
+          <div class="row" id="bgOpRow" style="display:none">
+            <span class="lbl">Opaklık</span>
+            <input type="range" class="flex-fill" id="slBgOp" min="5" max="100" value="100" oninput="applyBgStyle()">
+            <span class="val" id="bgOpVal">100%</span>
+          </div>
+        </div>
+      </div>
+
+    </div><div class="tab-pane" id="tab-photo">
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-wand-magic-sparkles"></i> Filtreler</small></div>
+        <div class="sb-card-body">
+          <div class="row"><span class="lbl">Parlaklık</span><input type="range" class="flex-fill" id="slBr" min="0" max="200" value="100" oninput="applyFilters()"><span class="val" id="brVal">100</span></div>
+          <div class="row"><span class="lbl">Kontrast</span><input type="range" class="flex-fill" id="slCt" min="0" max="200" value="100" oninput="applyFilters()"><span class="val" id="ctVal">100</span></div>
+          <div class="row"><span class="lbl">Doygunluk</span><input type="range" class="flex-fill" id="slSat" min="0" max="200" value="100" oninput="applyFilters()"><span class="val" id="satVal">100</span></div>
+          <div class="row"><span class="lbl">Bulanıklık</span><input type="range" class="flex-fill" id="slBlur" min="0" max="20" value="0" step=".5" oninput="applyFilters()"><span class="val" id="blurVal">0</span></div>
+          <div class="row"><span class="lbl">Opaklık</span><input type="range" class="flex-fill" id="slImgOp" min="10" max="100" value="100" oninput="applyFilters()"><span class="val" id="imgOpVal">100%</span></div>
+        </div>
+      </div>
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-droplet"></i> Renk Tonu</small></div>
+        <div class="sb-card-body">
+          <div class="row">
+            <span class="lbl">Renk</span>
+            <input type="color" id="tintColor" value="#000000" oninput="applyTint()">
+            <input type="range" class="flex-fill" id="slTint" min="0" max="90" value="0" oninput="applyTint()">
+            <span class="val" id="tintVal">0%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-camera"></i> Hazır Efektler</small></div>
+        <div class="sb-card-body">
+          <div class="lg">
+            <button class="lb" onclick="applyPreset('normal')"><i class="fa-solid fa-sun"></i>Normal</button>
+            <button class="lb" onclick="applyPreset('bw')"><i class="fa-solid fa-circle-half-stroke"></i>S&amp;B</button>
+            <button class="lb" onclick="applyPreset('sepia')"><i class="fa-solid fa-mug-hot"></i>Sepya</button>
+            <button class="lb" onclick="applyPreset('vivid')"><i class="fa-solid fa-bolt"></i>Canlı</button>
+            <button class="lb" onclick="applyPreset('dark')"><i class="fa-solid fa-moon"></i>Koyu</button>
+            <button class="lb" onclick="applyPreset('soft')"><i class="fa-solid fa-feather"></i>Yumuşak</button>
+          </div>
+        </div>
+      </div>
+
+    </div><div class="tab-pane" id="tab-text">
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-quote-left"></i> Yazı Alanı</small></div>
+        <div class="sb-card-body">
+          <div class="row"><span class="lbl">Font</span>
+            <select class="flex-fill" id="selQFont" onchange="applyText()">
+              <option value="'Inter',sans-serif">Inter</option>
+              <option value="'Roboto',sans-serif">Roboto</option>
+              <option value="'Open Sans',sans-serif">Open Sans</option>
+              <option value="'Montserrat',sans-serif">Montserrat</option>
+              <option value="'Lato',sans-serif">Lato</option>
+              <option value="'Oswald',sans-serif">Oswald</option>
+              <option value="'Raleway',sans-serif">Raleway</option>
+              <option value="'Poppins',sans-serif" selected>Poppins</option>
+              <option value="'Source Sans 3',sans-serif">Source Sans 3</option>
+              <option value="'Nunito',sans-serif">Nunito</option>
+              <option value="'Ubuntu',sans-serif">Ubuntu</option>
+              <option value="'Fira Sans',sans-serif">Fira Sans</option>
+              <option value="'Titillium Web',sans-serif">Titillium Web</option>
+              <option value="'Barlow',sans-serif">Barlow</option>
+              <option value="'DM Sans',sans-serif">DM Sans</option>
+              <option value="'Karla',sans-serif">Karla</option>
+              <option value="'Mulish',sans-serif">Mulish</option>
+              <option value="'Quicksand',sans-serif">Quicksand</option>
+              <option value="'Cabin',sans-serif">Cabin</option>
+              <option value="'Josefin Sans',sans-serif">Josefin Sans</option>
+              <option value="'Exo 2',sans-serif">Exo 2</option>
+              <option value="'Jost',sans-serif">Jost</option>
+              <option value="'Work Sans',sans-serif">Work Sans</option>
+              <option value="'Rubik',sans-serif">Rubik</option>
+              <option value="'Manrope',sans-serif">Manrope</option>
+              <option value="'Outfit',sans-serif">Outfit</option>
+              <option value="'Sora',sans-serif">Sora</option>
+              <option value="'Be Vietnam Pro',sans-serif">Be Vietnam Pro</option>
+              <option value="'Plus Jakarta Sans',sans-serif">Plus Jakarta Sans</option>
+              <option value="'Space Grotesk',sans-serif">Space Grotesk</option>
+              <option value="'Lexend',sans-serif">Lexend</option>
+              <option value="'Libre Franklin',sans-serif">Libre Franklin</option>
+              <option value="'Roboto Condensed',sans-serif">Roboto Condensed</option>
+              <option value="'Roboto Slab',serif">Roboto Slab</option>
+              <option value="'Playfair Display',serif">Playfair Display</option>
+              <option value="'Merriweather',serif">Merriweather</option>
+              <option value="'Libre Baskerville',serif">Libre Baskerville</option>
+              <option value="'EB Garamond',serif">EB Garamond</option>
+              <option value="'Cormorant Garamond',serif">Cormorant Garamond</option>
+              <option value="'Lora',serif">Lora</option>
+              <option value="'Crimson Text',serif">Crimson Text</option>
+              <option value="'Spectral',serif">Spectral</option>
+              <option value="'Source Serif 4',serif">Source Serif 4</option>
+              <option value="'Arvo',serif">Arvo</option>
+              <option value="'Bitter',serif">Bitter</option>
+              <option value="'Zilla Slab',serif">Zilla Slab</option>
+              <option value="'PT Sans',sans-serif">PT Sans</option>
+              <option value="'PT Serif',serif">PT Serif</option>
+              <option value="'Noto Sans',sans-serif">Noto Sans</option>
+              <option value="'Roboto Mono',monospace">Roboto Mono</option>
+              <option value="'Segoe UI',sans-serif">Segoe UI</option>
+            </select>
+          </div>
+          <div class="row">
+            <span class="lbl">Punto</span>
+            <input type="number" style="width:52px" id="inpQSz" value="36" min="8" max="80" onchange="applyText()">
+            <div class="ibg ms-1">
+              <button class="wb" id="qw300" onclick="setW('q',300,this)">Thin</button>
+              <button class="wb" id="qw400" onclick="setW('q',400,this)">Reg</button>
+              <button class="wb active" id="qw700" onclick="setW('q',700,this)">Bold</button>
+            </div>
+          </div>
+          <div class="row">
+            <span class="lbl">Yatay</span>
+            <div class="ibg">
+              <button class="ib active" id="qa-left" onclick="setAlign('left',this)" title="Sola hizala"><i class="fa-solid fa-align-left"></i></button>
+              <button class="ib" id="qa-center" onclick="setAlign('center',this)" title="Ortala"><i class="fa-solid fa-align-center"></i></button>
+              <button class="ib" id="qa-right" onclick="setAlign('right',this)" title="Sağa hizala"><i class="fa-solid fa-align-right"></i></button>
+            </div>
+          </div>
+          <div class="row">
+            <span class="lbl">Dikey</span>
+            <div class="ibg">
+              <button class="ib" id="qv-start" onclick="setVAlign('flex-start',this)" title="Yukarı hizala" style="flex-direction:column;gap:1px;font-size:9px"><i class="fa-solid fa-align-left" style="transform:rotate(-90deg);font-size:11px"></i></button>
+              <button class="ib active" id="qv-center" onclick="setVAlign('center',this)" title="Ortaya hizala" style="flex-direction:column;gap:1px;font-size:9px"><i class="fa-solid fa-align-center" style="transform:rotate(-90deg);font-size:11px"></i></button>
+              <button class="ib" id="qv-end" onclick="setVAlign('flex-end',this)" title="Aşağı hizala" style="flex-direction:column;gap:1px;font-size:9px"><i class="fa-solid fa-align-right" style="transform:rotate(-90deg);font-size:11px"></i></button>
+            </div>
+          </div>
+          <div class="row"><span class="lbl">Satır Aralığı</span><input type="range" class="flex-fill" id="slQLH" min="1" max="3" step=".05" value="1.65" oninput="applyText()"><span class="val" id="qLHVal">1.65</span></div>
+          <div class="row"><span class="lbl">Harf Aralığı</span><input type="range" class="flex-fill" id="slQLS" min="-2" max="10" step=".5" value="0" oninput="applyText()"><span class="val" id="qLSVal">0px</span></div>
+          <div class="row"><span class="lbl">Renk</span><input type="color" id="qColor" value="#ffffff" oninput="applyText()"></div>
+        </div>
+      </div>
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-signature"></i> Ad Alanı</small></div>
+        <div class="sb-card-body">
+          <div class="row"><span class="lbl">Font</span>
+            <select class="flex-fill" id="selNFont" onchange="applyText()">
+              <option value="'Montserrat',sans-serif">Montserrat</option>
+              <option value="'Inter',sans-serif">Inter</option>
+              <option value="'Roboto',sans-serif">Roboto</option>
+              <option value="'Open Sans',sans-serif">Open Sans</option>
+              <option value="'Lato',sans-serif">Lato</option>
+              <option value="'Oswald',sans-serif">Oswald</option>
+              <option value="'Raleway',sans-serif">Raleway</option>
+              <option value="'Poppins',sans-serif" selected>Poppins</option>
+              <option value="'Source Sans 3',sans-serif">Source Sans 3</option>
+              <option value="'Nunito',sans-serif">Nunito</option>
+              <option value="'Ubuntu',sans-serif">Ubuntu</option>
+              <option value="'Fira Sans',sans-serif">Fira Sans</option>
+              <option value="'Titillium Web',sans-serif">Titillium Web</option>
+              <option value="'Barlow',sans-serif">Barlow</option>
+              <option value="'DM Sans',sans-serif">DM Sans</option>
+              <option value="'Karla',sans-serif">Karla</option>
+              <option value="'Mulish',sans-serif">Mulish</option>
+              <option value="'Quicksand',sans-serif">Quicksand</option>
+              <option value="'Cabin',sans-serif">Cabin</option>
+              <option value="'Josefin Sans',sans-serif">Josefin Sans</option>
+              <option value="'Exo 2',sans-serif">Exo 2</option>
+              <option value="'Jost',sans-serif">Jost</option>
+              <option value="'Work Sans',sans-serif">Work Sans</option>
+              <option value="'Rubik',sans-serif">Rubik</option>
+              <option value="'Manrope',sans-serif">Manrope</option>
+              <option value="'Outfit',sans-serif">Outfit</option>
+              <option value="'Sora',sans-serif">Sora</option>
+              <option value="'Be Vietnam Pro',sans-serif">Be Vietnam Pro</option>
+              <option value="'Plus Jakarta Sans',sans-serif">Plus Jakarta Sans</option>
+              <option value="'Space Grotesk',sans-serif">Space Grotesk</option>
+              <option value="'Lexend',sans-serif">Lexend</option>
+              <option value="'Libre Franklin',sans-serif">Libre Franklin</option>
+              <option value="'Roboto Condensed',sans-serif">Roboto Condensed</option>
+              <option value="'Roboto Slab',serif">Roboto Slab</option>
+              <option value="'Playfair Display',serif">Playfair Display</option>
+              <option value="'Merriweather',serif">Merriweather</option>
+              <option value="'Libre Baskerville',serif">Libre Baskerville</option>
+              <option value="'EB Garamond',serif">EB Garamond</option>
+              <option value="'Cormorant Garamond',serif">Cormorant Garamond</option>
+              <option value="'Lora',serif">Lora</option>
+              <option value="'Crimson Text',serif">Crimson Text</option>
+              <option value="'Spectral',serif">Spectral</option>
+              <option value="'Source Serif 4',serif">Source Serif 4</option>
+              <option value="'Arvo',serif">Arvo</option>
+              <option value="'Bitter',serif">Bitter</option>
+              <option value="'Zilla Slab',serif">Zilla Slab</option>
+              <option value="'PT Sans',sans-serif">PT Sans</option>
+              <option value="'PT Serif',serif">PT Serif</option>
+              <option value="'Noto Sans',sans-serif">Noto Sans</option>
+              <option value="'Roboto Mono',monospace">Roboto Mono</option>
+              <option value="'Segoe UI',sans-serif">Segoe UI</option>
+            </select>
+          </div>
+          <div class="row">
+            <span class="lbl">Punto</span>
+            <input type="number" style="width:52px" id="inpNSz" value="25" min="6" max="72" onchange="applyText()">
+            <div class="ibg ms-1">
+              <button class="wb" id="nw400" onclick="setW('n',400,this)">Reg</button>
+              <button class="wb active" id="nw700" onclick="setW('n',700,this)">Bold</button>
+              <button class="wb" id="nw800" onclick="setW('n',800,this)">Black</button>
+            </div>
+          </div>
+          <div class="row"><span class="lbl">Harf Aralığı</span><input type="range" class="flex-fill" id="slNLS" min="-2" max="14" step=".5" value="0" oninput="applyText()"><span class="val" id="nLSVal">0px</span></div>
+          <div class="row"><span class="lbl">Renk</span><input type="color" id="nColor" value="#ffffff" oninput="applyText()"></div>
+        </div>
+      </div>
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-id-badge"></i> Ünvan Alanı</small></div>
+        <div class="sb-card-body">
+          <div class="row"><span class="lbl">Font</span>
+            <select class="flex-fill" id="selTFont" onchange="applyText()">
+              <option value="'Poppins',sans-serif" selected>Poppins</option>
+              <option value="'Inter',sans-serif">Inter</option>
+              <option value="'Roboto',sans-serif">Roboto</option>
+              <option value="'Open Sans',sans-serif">Open Sans</option>
+              <option value="'Montserrat',sans-serif">Montserrat</option>
+              <option value="'Lato',sans-serif">Lato</option>
+              <option value="'Oswald',sans-serif">Oswald</option>
+              <option value="'Raleway',sans-serif">Raleway</option>
+              <option value="'Source Sans 3',sans-serif">Source Sans 3</option>
+              <option value="'Nunito',sans-serif">Nunito</option>
+              <option value="'Ubuntu',sans-serif">Ubuntu</option>
+              <option value="'Fira Sans',sans-serif">Fira Sans</option>
+              <option value="'Titillium Web',sans-serif">Titillium Web</option>
+              <option value="'Barlow',sans-serif">Barlow</option>
+              <option value="'DM Sans',sans-serif">DM Sans</option>
+              <option value="'Karla',sans-serif">Karla</option>
+              <option value="'Mulish',sans-serif">Mulish</option>
+              <option value="'Quicksand',sans-serif">Quicksand</option>
+              <option value="'Cabin',sans-serif">Cabin</option>
+              <option value="'Josefin Sans',sans-serif">Josefin Sans</option>
+              <option value="'Exo 2',sans-serif">Exo 2</option>
+              <option value="'Jost',sans-serif">Jost</option>
+              <option value="'Work Sans',sans-serif">Work Sans</option>
+              <option value="'Rubik',sans-serif">Rubik</option>
+              <option value="'Manrope',sans-serif">Manrope</option>
+              <option value="'Outfit',sans-serif">Outfit</option>
+              <option value="'Sora',sans-serif">Sora</option>
+              <option value="'Be Vietnam Pro',sans-serif">Be Vietnam Pro</option>
+              <option value="'Plus Jakarta Sans',sans-serif">Plus Jakarta Sans</option>
+              <option value="'Space Grotesk',sans-serif">Space Grotesk</option>
+              <option value="'Lexend',sans-serif">Lexend</option>
+              <option value="'Libre Franklin',sans-serif">Libre Franklin</option>
+              <option value="'Roboto Condensed',sans-serif">Roboto Condensed</option>
+              <option value="'Roboto Slab',serif">Roboto Slab</option>
+              <option value="'Playfair Display',serif">Playfair Display</option>
+              <option value="'Merriweather',serif">Merriweather</option>
+              <option value="'Libre Baskerville',serif">Libre Baskerville</option>
+              <option value="'EB Garamond',serif">EB Garamond</option>
+              <option value="'Cormorant Garamond',serif">Cormorant Garamond</option>
+              <option value="'Lora',serif">Lora</option>
+              <option value="'Crimson Text',serif">Crimson Text</option>
+              <option value="'Spectral',serif">Spectral</option>
+              <option value="'Source Serif 4',serif">Source Serif 4</option>
+              <option value="'Arvo',serif">Arvo</option>
+              <option value="'Bitter',serif">Bitter</option>
+              <option value="'Zilla Slab',serif">Zilla Slab</option>
+              <option value="'PT Sans',sans-serif">PT Sans</option>
+              <option value="'PT Serif',serif">PT Serif</option>
+              <option value="'Noto Sans',sans-serif">Noto Sans</option>
+              <option value="'Roboto Mono',monospace">Roboto Mono</option>
+              <option value="'Segoe UI',sans-serif">Segoe UI</option>
+            </select>
+          </div>
+          <div class="row">
+            <span class="lbl">Punto</span>
+            <input type="number" style="width:52px" id="inpTSz" value="20" min="6" max="60" onchange="applyText()">
+            <div class="ibg ms-1">
+              <button class="wb" id="tw300" onclick="setW('t',300,this)">Thin</button>
+              <button class="wb active" id="tw400" onclick="setW('t',400,this)">Reg</button>
+              <button class="wb" id="tw700" onclick="setW('t',700,this)">Bold</button>
+            </div>
+          </div>
+          <div class="row"><span class="lbl">Ad/Ünvan Aralığı</span><input type="range" class="flex-fill" id="slTGap" min="-6" max="24" value="0" oninput="applyText()"><span class="val" id="tGapVal">0px</span></div>
+          <div class="row"><span class="lbl">Renk</span><input type="color" id="tColor" value="#e0e0e0" oninput="applyText()"></div>
+        </div>
+      </div>
+
+
+    </div><div class="tab-pane" id="tab-colors">
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-fill-drip"></i> İçerik Paneli</small></div>
+        <div class="sb-card-body">
+          <div class="row">
+            <span class="lbl">Renk 1</span><input type="color" id="bgC1" value="#142052" oninput="applyBgGrad()">
+            <span class="lbl ms-2">Renk 2</span><input type="color" id="bgC2" value="#2d49b6" oninput="applyBgGrad()">
+          </div>
+          <div class="row"><span class="lbl">Açı</span><input type="range" class="flex-fill" id="slBgAngle" min="0" max="360" value="135" oninput="applyBgGrad()"><span class="val" id="bgAngleVal">135°</span></div>
+          <div class="row"><span class="lbl">Opaklık</span><input type="range" class="flex-fill" id="slBgPanelOp" min="0" max="100" value="25" oninput="applyBgGrad()"><span class="val" id="bgPanelOpVal">25%</span></div>
+          <div class="sb-hr"></div>
+          <div class="row">
+            <span class="lbl">Düz Renk</span>
+            <div class="form-check form-switch ms-1"><input class="form-check-input" type="checkbox" id="cbSolidBg" onchange="applyBgGrad()"></div>
+            <input type="color" id="bgSolid" value="#3a5298" oninput="applyBgGrad()" style="margin-left:7px">
+          </div>
+          <div class="sb-hr"></div>
+          <div class="row"><span class="lbl">Yazı Zemini</span><input type="color" id="quoteBgColor" value="#000000" oninput="applyQuoteBg()" style="flex-shrink:0"><input type="range" class="flex-fill" id="slQuoteBgOp" min="0" max="100" value="0" oninput="applyQuoteBg()"><span class="val" id="quoteBgOpVal">0%</span></div>
+        </div>
+      </div>
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-rectangle-ad"></i> Name Bar Rengi</small></div>
+        <div class="sb-card-body">
+          <div class="row">
+            <span class="lbl">Renk 1</span><input type="color" id="barC1" value="#9b1c2e" oninput="applyBarColor()">
+            <span class="lbl ms-2">Renk 2</span><input type="color" id="barC2" value="#c0273d" oninput="applyBarColor()">
+          </div>
+          <div class="row"><span class="lbl">Açı</span><input type="range" class="flex-fill" id="slBarAngle" min="0" max="360" value="90" oninput="applyBarColor()"><span class="val" id="barAngleVal">90°</span></div>
+          <div class="sb-hr"></div>
+          <div class="row">
+            <span class="lbl">Düz Renk</span>
+            <div class="form-check form-switch ms-1"><input class="form-check-input" type="checkbox" id="cbSolidBar" onchange="applyBarColor()"></div>
+            <input type="color" id="barSolid" value="#9b1c2e" oninput="applyBarColor()" style="margin-left:7px">
+          </div>
+          <div class="row"><span class="lbl">Bar Opaklık</span><input type="range" class="flex-fill" id="slBarOp" min="0" max="100" value="100" oninput="applyBarColor()"><span class="val" id="barOpVal">100%</span></div>
+        </div>
+      </div>
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-image"></i> Fotoğraf Arka Planı</small></div>
+        <div class="sb-card-body">
+          <div class="row"><span class="lbl">Renk</span><input type="color" id="photoBgColor" value="#1a1a2e" oninput="$('photoPanel').style.background=this.value"></div>
+        </div>
+      </div>
+
+    </div><div class="tab-pane" id="tab-export">
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-photo-film"></i> Çözünürlük</small></div>
+        <div class="sb-card-body">
+          <div class="row">
+            <span class="lbl w">Hazır Boyut</span>
+            <select class="flex-fill" id="selRes" onchange="onResChange(this.value)">
+              <option value="1920x1080">1920×1080 (Full HD)</option>
+              <option value="3840x2160">3840×2160 (4K)</option>
+              <option value="1080x1080">1080×1080 (Instagram)</option>
+              <option value="1080x1920">1080×1920 (Story)</option>
+              <option value="1280x720">1280×720 (HD)</option>
+              <option value="custom">Özel…</option>
+            </select>
+          </div>
+          <div class="row" id="customRow" style="display:none">
+            <input type="number" id="cusW" value="1920" min="100" style="width:62px" oninput="onResChange($('selRes').value)">
+            <span style="color:#64748b;font-size:11px;text-align:center;padding:0 4px">×</span>
+            <input type="number" id="cusH" value="1080" min="100" style="width:62px" oninput="onResChange($('selRes').value)">
+          </div>
+        </div>
+      </div>
+
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-file-image"></i> İmaj Olarak Dışarı Aktar</small></div>
+        <div class="sb-card-body">
+          <div class="row">
+            <div class="ibg gap-2">
+              <button class="wb" id="fmtJpg" onclick="setFmt('jpg',this)">JPG</button>
+              <button class="wb active" id="fmtPng" onclick="setFmt('png',this)">PNG</button>
+              <button class="wb" id="fmtWebp" onclick="setFmt('webp',this)">WebP</button>
+            </div>
+          </div>
+          <div style="font-size:9.5px;color:#64748b;line-height:1.5;">Video için aşağıdaki <b style="color:#94a3b8">Video Dışa Aktar</b> kartını kullanın.</div>
+          <div class="row" id="qualRow" style="display:none">
+            <span class="lbl">Kalite</span>
+            <input type="range" class="flex-fill" id="slQuality" min="50" max="100" value="95" oninput="$('qualVal').textContent=this.value+'%'">
+            <span class="val" id="qualVal">95%</span>
+          </div>
+          <button class="btn btn-green w-100" style="justify-content:center;" onclick="exportImg()">
+            <i class="fa-solid fa-download"></i> Görseli İndir
+          </button>
+        </div>
+      </div>
+
+      <div class="sb-card" id="vidExportCard">
+        <div class="sb-card-head"><small><i class="fa-solid fa-film"></i> Video Dışa Aktar (MP4 / WebM)</small></div>
+        <div class="sb-card-body">
+          <div id="vidNoneHint" style="font-size:10px;color:#fbbf24;line-height:1.5;">Arka plana ya da fotoğraf alanına video ekleyebilirsin; video eklemesen de sabit içerikle video üretilir.</div>
+          <div class="row">
+            <span class="lbl">Format</span>
+            <select class="flex-fill" id="selVidFmt">
+              <option value="mp4">MP4</option>
+              <option value="webm">WebM</option>
+            </select>
+          </div>
+          <div class="row">
+            <span class="lbl">Başlangıç</span>
+            <input type="number" id="vidStart" min="0" step="0.1" value="0" style="width:70px" oninput="onVidStartChange()">
+            <span class="val" style="width:auto;margin-left:4px">sn</span>
+          </div>
+          <div class="row">
+            <span class="lbl">Süre</span>
+            <input type="number" id="vidDur" min="1" step="0.1" value="10" style="width:70px">
+            <span class="val" style="width:auto;margin-left:4px">sn</span>
+          </div>
+          <div class="row">
+            <span class="lbl">FPS</span>
+            <select class="flex-fill" id="selVidFps">
+              <option value="25">25</option>
+              <option value="30" selected>30</option>
+              <option value="50">50</option>
+              <option value="60">60</option>
+            </select>
+          </div>
+          <div class="row">
+            <label style="font-size:10.5px;color:#94a3b8;display:flex;align-items:center;gap:6px;cursor:pointer;"><input type="checkbox" id="cbVidAudio" checked> Videoların sesini dahil et</label>
+          </div>
+          <div class="row">
+            <label style="font-size:10.5px;color:#94a3b8;display:flex;align-items:center;gap:6px;cursor:pointer;"><input type="checkbox" id="cbVidAnim" checked> Giriş/çıkış animasyonu</label>
+          </div>
+          <div class="row">
+            <span class="lbl">Anim. Süresi</span>
+            <select class="flex-fill" id="selVidAnimDur">
+              <option value="0.25">Çok hızlı (0,25 sn)</option>
+              <option value="0.4" selected>Hızlı (0,4 sn)</option>
+              <option value="0.7">Orta (0,7 sn)</option>
+            </select>
+          </div>
+          <div class="row">
+            <span class="lbl">Zoom Yönü</span>
+            <select class="flex-fill" id="selVidAnimOrg">
+              <option value="bottom" selected>Alttan</option>
+              <option value="top">Üstten</option>
+            </select>
+          </div>
+          <div class="row">
+            <span class="lbl">Kart Öncesi</span>
+            <input type="number" id="vidLead" min="0" step="0.1" value="2" style="width:70px">
+            <span class="val" style="width:auto;margin-left:4px">sn</span>
+          </div>
+          <div class="row">
+            <span class="lbl">Kart Sonrası</span>
+            <input type="number" id="vidTail" min="0" step="0.1" value="2" style="width:70px">
+            <span class="val" style="width:auto;margin-left:4px">sn</span>
+          </div>
+          <div style="font-size:9.5px;color:#64748b;line-height:1.5;">Video, kart çıkmadan önce "Kart Öncesi" kadar yalnızca arka planla başlar; kart kapandıktan sonra "Kart Sonrası" kadar arka planla biter. Tüm içerik (fotoğraf, yazı alanı, bant, yazılar) aynı anda, seçtiğin kenardan zoom yaparak belirir. Video sonunda aynı hareket tersine işler ve yalnızca arka plan kalır.</div>
+          <button class="btn btn-green w-100" style="justify-content:center;" onclick="exportVideo()">
+            <i class="fa-solid fa-film"></i> Videoyu İndir
+          </button>
+          <div id="vidInfo" style="font-size:9.5px;color:#64748b;line-height:1.5;">Video gerçek zamanlı kaydedilir (süre kadar bekler); bitene kadar bu sekmeyi açık ve ön planda tutun. Süre, videonun kalan kısmından uzunsa video başa sarar.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="tab-pane" id="tab-help">
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-photo-film"></i> Grafik Şablon</small></div>
+        <div class="sb-card-body" style="padding:10px 12px;gap:6px;">
+          <div style="text-align:center;padding:6px 0 2px;">
+            <i class="fa-solid fa-photo-film" style="font-size:26px;color:#6366f1;"></i>
+            <div style="font-size:12px;font-weight:800;color:#e2e8f0;margin-top:5px;">Grafik Şablon 2025</div>
+            <div style="font-size:10px;color:#475569;margin-top:2px;">TRT Grafik Araçları · v2.0</div>
+          </div>
+          <p style="font-size:10px;color:#64748b;line-height:1.7;margin:4px 0 0;text-align:center;">
+            Haber grafikleri, alıntı kartları ve sosyal medya görselleri üretmek için tasarlanmış profesyonel bir araçtır.
+          </p>
+        </div>
+      </div>
+      <div class="sb-card">
+        <div class="sb-card-head"><small><i class="fa-solid fa-book-open"></i> Kılavuz Konuları</small></div>
+        <div class="sb-card-body" style="padding:5px 6px;gap:2px;">
+          <button class="help-topic-btn active" id="htb-welcome" onclick="showHelpPage('welcome',this)"><i class="fa-solid fa-house"></i>Genel Bakış</button>
+          <button class="help-topic-btn" id="htb-layout" onclick="showHelpPage('layout',this)"><i class="fa-solid fa-table-columns"></i>Düzen &amp; Boyut</button>
+          <button class="help-topic-btn" id="htb-photo" onclick="showHelpPage('photo',this)"><i class="fa-solid fa-image"></i>Fotoğraf</button>
+          <button class="help-topic-btn" id="htb-text" onclick="showHelpPage('text',this)"><i class="fa-solid fa-font"></i>Metin</button>
+          <button class="help-topic-btn" id="htb-colors" onclick="showHelpPage('colors',this)"><i class="fa-solid fa-palette"></i>Renkler</button>
+          <button class="help-topic-btn" id="htb-persons" onclick="showHelpPage('persons',this)"><i class="fa-solid fa-address-book"></i>Kişi Kayıtları</button>
+          <button class="help-topic-btn" id="htb-export" onclick="showHelpPage('export',this)"><i class="fa-solid fa-download"></i>Dışa Aktarma</button>
+        </div>
+      </div>
+    </div>
+
+    </div><div class="sb-footer">
+    <button class="btn btn-green w-100" style="justify-content:center;" onclick="exportImg()">
+      <i class="fa-solid fa-download"></i> Görseli İndir
+    </button>
+  </div>
+</div><div class="canvas-area" style="position:relative;overflow:hidden;">
+
+<div id="helpOverlay">
+  <div class="ho-topbar">
+    <i class="fa-solid fa-circle-question" style="color:#6366f1;font-size:15px;flex-shrink:0;"></i>
+    <h4 id="hoTitle">Kullanım Kılavuzu</h4>
+    <button class="ho-close" onclick="closeHelpOverlay()" title="Kapat"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div class="ho-body" id="hoBody"></div>
+</div>
+
+  <div class="bg-wrap">
+    <div class="bg-aspect" id="bgAspect">
+      <div class="bg-frame" id="bgFrame">
+        <div id="bgImgLayer"></div>
+        <video id="bgVideo" muted loop playsinline autoplay></video>
+        <div class="card-wrap">
+          <div class="card-aspect" id="cardAspect">
+            <div class="card-inner" id="card">
+
+              <div class="photo-panel empty" id="photoPanel">
+                <img id="photoImg" alt="">
+                <video id="photoVideo" muted loop playsinline autoplay></video>
+                <div id="photoTint"></div>
+                <div class="photo-overlay">
+                  <i class="fa-solid fa-cloud-arrow-up fa-2x" style="opacity:.7"></i>
+                  <span class="ov-label">Fotoğraf veya video seçin<br>ya da sürükleyin</span>
+                </div>
+                <div class="photo-controls" id="photoControls">
+                  <button class="pc-btn pc-camera" onclick="$('fileInput').click()" title="Fotoğraf Seç"><i class="fa-solid fa-camera"></i></button>
+                  <div class="pc-sep"></div>
+                  <button class="pc-btn" id="btnZoomIn" title="Büyüt"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                  <button class="pc-btn" id="btnZoomOut" title="Küçült"><i class="fa-solid fa-magnifying-glass-minus"></i></button>
+                  <div class="pc-sep"></div>
+                  <button class="pc-btn" id="btnFlipH" title="Yatay Çevir"><i class="fa-solid fa-left-right"></i></button>
+                  <button class="pc-btn" id="btnFlipV" title="Dikey Çevir"><i class="fa-solid fa-up-down"></i></button>
+                  <div class="pc-sep"></div>
+                  <button class="pc-btn" id="btnReset" title="Sıfırla"><i class="fa-solid fa-rotate-left"></i></button>
+                </div>
+              </div>
+
+              <input type="file" id="fileInput" accept="image/*,video/*" style="display:none">
+
+              <div class="content-panel namebar-bottom" id="contentPanel">
+                <div class="quote-bg" id="quoteBg"></div>
+                <div class="quote-area" id="quoteArea">
+                  <div id="quoteText" contenteditable="true" spellcheck="false" data-ph="Buraya yazınızı yazın…"></div>
+                </div>
+                <div class="name-bar-wrap pos-bottom-left" id="nameBarWrap">
+                  <div class="name-bar" id="nameBar">
+                    <div class="bar-bg" id="barBg"></div>
+                    <div id="nameField" contenteditable="true" spellcheck="false" data-ph="Buraya adınızı yazınız…"></div>
+                    <div id="titleField" contenteditable="true" spellcheck="false" data-ph="Buraya ünvanınızı yazınız…"></div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="right-panel" id="rightPanel">
+
+  <div class="rp-head">
+    <i class="fa-solid fa-address-book" style="color:#6366f1;font-size:14px;"></i>
+    <h6>Kişi Kayıtları</h6>
+    <span class="rp-count" id="rp-count">0</span>
+  </div>
+
+  <div class="rp-tools">
+    <div class="search-wrap">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" class="rp-search" id="rpSearch"
+             placeholder="Ada veya ünvana göre ara…"
+             oninput="renderRpList()">
+    </div>
+    <div class="rp-btn-row">
+      <button class="rp-btn rp-btn-save" onclick="openAddModal()" title="Yeni kayıt ekle">
+        <i class="fa-solid fa-user-plus"></i> Ekle
+      </button>
+      <button class="rp-btn rp-btn-exp" onclick="exportPersonsXLSX()" title="Excel olarak dışa aktar">
+        <i class="fa-solid fa-file-excel"></i> Excel
+      </button>
+      <button class="rp-btn rp-btn-imp" onclick="document.getElementById('rpImport').click()" title="Excel'den içe aktar">
+        <i class="fa-solid fa-file-arrow-up"></i> İçe Aktar
+      </button>
+    </div>
+    <input type="file" id="rpImport" accept=".xlsx,.xls,.csv" style="display:none"
+           onchange="importPersonsXLSX(this)">
+  </div>
+
+  <div class="rp-list" id="rpList"></div>
+
+</div>
+
+<div id="pkModal" style="
+  display:none;position:fixed;inset:0;z-index:99999;
+  background:rgba(0,0,0,.7);backdrop-filter:blur(4px);
+  align-items:center;justify-content:center;">
+  <div style="
+    background:#1e293b;border:1px solid #334155;border-radius:14px;
+    width:340px;max-width:94vw;padding:22px 22px 18px;
+    box-shadow:0 24px 60px rgba(0,0,0,.6);display:flex;flex-direction:column;gap:14px;">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <i class="fa-solid fa-user-pen" style="color:#6366f1;font-size:16px;"></i>
+      <span id="pkModalTitle" style="font-size:13px;font-weight:700;color:#e2e8f0;flex:1;">Yeni Kişi Ekle</span>
+      <button onclick="closeModal()" style="background:none;border:none;color:#64748b;font-size:16px;cursor:pointer;padding:2px 6px;">✕</button>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:9px;">
+      <div>
+        <label style="font-size:10px;font-weight:700;color:#64748b;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:4px;">Fotoğraf (opsiyonel)</label>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div id="pkPhotoPrev" onclick="$('pkModalPhotoInput').click()" title="Fotoğraf seç" style="width:64px;height:64px;border-radius:50%;flex-shrink:0;background:#0f172a center/cover no-repeat;border:1px dashed #475569;display:flex;align-items:center;justify-content:center;color:#64748b;font-size:20px;cursor:pointer;overflow:hidden;"><i class="fa-solid fa-camera"></i></div>
+          <div style="display:flex;flex-direction:column;gap:6px;flex:1;">
+            <button type="button" onclick="$('pkModalPhotoInput').click()" style="padding:6px 8px;border-radius:8px;border:1px solid #334155;background:#0f172a;color:#cbd5e1;font-size:11px;font-weight:600;cursor:pointer;"><i class="fa-solid fa-image"></i> Fotoğraf Seç</button>
+            <button type="button" id="pkPhotoDel" onclick="clearModalPhoto()" style="display:none;padding:6px 8px;border-radius:8px;border:1px solid #334155;background:transparent;color:#f87171;font-size:11px;font-weight:600;cursor:pointer;"><i class="fa-solid fa-trash"></i> Kaldır</button>
+          </div>
+          <input type="file" id="pkModalPhotoInput" accept="image/*" style="display:none">
+        </div>
+      </div>
+      <div>
+        <label style="font-size:10px;font-weight:700;color:#64748b;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:4px;">Ad Soyad *</label>
+        <input id="pkModalName" type="text" placeholder="Ad Soyad" style="
+          width:100%;background:#0f172a;border:1px solid #334155;color:#e2e8f0;
+          border-radius:8px;padding:7px 10px;font-size:12px;outline:none;
+          font-family:inherit;">
+      </div>
+      <div>
+        <label style="font-size:10px;font-weight:700;color:#64748b;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:4px;">Kurmancî</label>
+        <input id="pkModalT1" type="text" placeholder="Kurmancî ünvan" style="
+          width:100%;background:#0f172a;border:1px solid #334155;color:#e2e8f0;
+          border-radius:8px;padding:7px 10px;font-size:12px;outline:none;
+          font-family:inherit;">
+      </div>
+      <div>
+        <label style="font-size:10px;font-weight:700;color:#64748b;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:4px;">Zazakî</label>
+        <input id="pkModalT2" type="text" placeholder="Zazakî ünvan (opsiyonel)" style="
+          width:100%;background:#0f172a;border:1px solid #334155;color:#e2e8f0;
+          border-radius:8px;padding:7px 10px;font-size:12px;outline:none;
+          font-family:inherit;">
+      </div>
+    </div>
+    <div style="display:flex;gap:8px;margin-top:2px;">
+      <button onclick="closeModal()" style="
+        flex:1;padding:8px;border-radius:8px;border:none;
+        background:#334155;color:#94a3b8;font-size:12px;font-weight:600;cursor:pointer;">
+        İptal
+      </button>
+      <button onclick="submitModal()" style="
+        flex:2;padding:8px;border-radius:8px;border:none;
+        background:#6366f1;color:#fff;font-size:12px;font-weight:700;cursor:pointer;">
+        <i class="fa-solid fa-check"></i> Kaydet
+      </button>
+    </div>
+  </div>
+</div>
+
+</div><script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+'use strict';
+
+// ── Kısayol ──
+function $(id){ return document.getElementById(id); }
+
+// ── TAB ──
+function switchTab(id, btn){
+  document.querySelectorAll('.tab-pane').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab-nav button').forEach(b=>b.classList.remove('active'));
+  $('tab-'+id).classList.add('active');
+  btn.classList.add('active');
+}
+
+// ── LAYOUT ──
+const card = $('card');
+function setLayout(mode, btn){
+  card.className = 'card-inner' + (mode==='photo-left' ? '' : ' '+mode);
+  document.querySelectorAll('.lb').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  const pp = $('photoPanel');
+  if(mode==='photo-top'||mode==='photo-bottom'){
+    pp.style.width='100%'; pp.style.height='55%';
+  } else {
+    pp.style.height='';
+    setPhotoW($('slPhotoW').value);
+  }
+  if(imgLoaded) setTimeout(fitCover,350);
+  updateNameBarRadius();
+}
+function setPhotoW(v){
+  if(!card.classList.contains('photo-top')&&!card.classList.contains('photo-bottom'))
+    $('photoPanel').style.width=v+'%';
+  $('photoWVal').textContent=v+'%';
+}
+function setCardR(v){ card.style.borderRadius=v+'px'; $('cardRVal').textContent=v+'px'; }
+function setBarR(v){
+  $('barRVal').textContent = v+'px';
+  const r = v+'px';
+  document.documentElement.style.setProperty('--bar-r', r);
+  $('nameBar').style.borderRadius = '';
+}
+
+// ── AD/ÜNVAN KONUMU ──
+let _namePos = 'bottom-left';
+function setNamePos(pos, btn) {
+  _namePos = pos;
+  const wrap   = $('nameBarWrap');
+  const cpanel = $('contentPanel');
+  wrap.classList.remove('pos-bottom-left','pos-bottom-right','pos-top-left','pos-top-right');
+  wrap.classList.add('pos-' + pos);
+  const isTop = pos.startsWith('top');
+  cpanel.classList.toggle('namebar-top',    isTop);
+  cpanel.classList.toggle('namebar-bottom', !isTop);
+  document.querySelectorAll('.nb').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  updateNameBarRadius();
+}
+
+// ── ÜNVAN ALANINI GÖSTER/GİZLE ──
+function toggleTitleField(show) { $('titleField').style.display = show ? '' : 'none'; }
+
+// ── AD/ÜNVAN BARINI GÖSTER/GİZLE ──
+function toggleNameBar(show) {
+  $('nameBarWrap').style.display = show ? '' : 'none';
+  $('contentPanel').classList.toggle('no-namebar', !show);
+}
+
+// ── NAME BAR RADIUS GÜNCELLE ──
+function updateNameBarRadius() {
+  const r = getComputedStyle(document.documentElement).getPropertyValue('--bar-r').trim() || '36px';
+  const isRight = card.classList.contains('photo-right');
+  const pos = _namePos;
+  let br = '0 0 0 0';
+  if (pos === 'bottom-left') {
+    br = isRight ? `0 ${r} 0 0` : `0 ${r} 0 0`;
+  } else if (pos === 'bottom-right') {
+    br = isRight ? `${r} 0 0 0` : `${r} 0 0 0`;
+  } else if (pos === 'top-left') {
+    br = isRight ? `0 0 ${r} 0` : `0 0 ${r} 0`;
+  } else if (pos === 'top-right') {
+    br = isRight ? `0 0 0 ${r}` : `0 0 0 ${r}`;
+  }
+  $('nameBar').style.borderRadius = br;
+}
+
+// ── MARGIN ──
+const margins = {top:255,right:255,bottom:265,left:255};
+function cap(s){ return s[0].toUpperCase()+s.slice(1); }
+function syncMargins(changed){
+  const linked = $('cbMarginLink').checked;
+  if(changed==='all'){
+    if(linked){ const v=margins.top; margins.right=v; margins.left=v; margins.bottom=Math.round(v*1.33); }
+  } else {
+    margins[changed] = parseInt($('slM'+cap(changed)).value);
+    if(linked && changed!=='bottom'){
+      const v=margins[changed]; margins.top=v; margins.right=v; margins.left=v; margins.bottom=Math.round(v*1.33);
+    }
+  }
+  ['top','right','bottom','left'].forEach(s=>{
+    $('slM'+cap(s)).value=margins[s];
+    $('m'+cap(s)+'Val').textContent=margins[s]+'px';
+  });
+  $('bgFrame').style.padding=`${margins.top}px ${margins.right}px ${margins.bottom}px ${margins.left}px`;
+}
+syncMargins('all');
+
+// ══════════════════════════════════════════
+// KİŞİ KAYIT SİSTEMİ
+// ══════════════════════════════════════════
+const PERSON_KEY = 'grafik_persons_v3';
+let _modalEditId  = null;
+let _modalPhoto   = '';
+
+// Fotoğrafı küçült (localStorage dolmasın) → JPEG data URL
+function resizeDataURL(src, maxSide, quality, cb) {
+  const im = new Image();
+  im.onload = () => {
+    const k = Math.min(1, maxSide / Math.max(im.naturalWidth, im.naturalHeight));
+    const c = document.createElement('canvas');
+    c.width  = Math.max(1, Math.round(im.naturalWidth  * k));
+    c.height = Math.max(1, Math.round(im.naturalHeight * k));
+    const g = c.getContext('2d');
+    g.fillStyle = '#000'; g.fillRect(0, 0, c.width, c.height);
+    g.drawImage(im, 0, 0, c.width, c.height);
+    try { cb(c.toDataURL('image/jpeg', quality)); } catch (e) { cb(src); }
+  };
+  im.onerror = () => cb('');
+  im.src = src;
+}
+function updatePkPhotoPreview() {
+  const prev = $('pkPhotoPrev'), del = $('pkPhotoDel');
+  if (_modalPhoto) {
+    prev.style.backgroundImage = "url('" + _modalPhoto + "')";
+    prev.innerHTML = ''; prev.style.borderStyle = 'solid';
+    del.style.display = '';
+  } else {
+    prev.style.backgroundImage = 'none';
+    prev.innerHTML = '<i class="fa-solid fa-camera"></i>'; prev.style.borderStyle = 'dashed';
+    del.style.display = 'none';
+  }
+}
+function clearModalPhoto() { _modalPhoto = ''; updatePkPhotoPreview(); }
+$('pkModalPhotoInput').addEventListener('change', e => {
+  const f = e.target.files[0]; e.target.value = '';
+  if (!f || !f.type.startsWith('image/')) return;
+  const r = new FileReader();
+  r.onload = ev => resizeDataURL(ev.target.result, 1200, 0.85, out => { if (out) { _modalPhoto = out; updatePkPhotoPreview(); } });
+  r.readAsDataURL(f);
+});
+
+function loadPersons()    { try { return JSON.parse(localStorage.getItem(PERSON_KEY))||[]; } catch(e) { return []; } }
+function savePersons(arr) {
+  try { localStorage.setItem(PERSON_KEY, JSON.stringify(arr)); }
+  catch(e) { alert('Kayıt yapılamadı (tarayıcı depolaması dolu ya da kapalı):\n' + e.message); }
+}
+
+function openAddModal() {
+  _modalEditId = null;
+  $('pkModalTitle').textContent = 'Yeni Kişi Ekle';
+  $('pkModalName').value = ($('nameField').textContent||'').trim();
+  $('pkModalT1').value   = ($('titleField').textContent||'').trim();
+  $('pkModalT2').value   = '';
+  _modalPhoto = '';
+  updatePkPhotoPreview();
+  if (typeof imgLoaded !== 'undefined' && imgLoaded && photoBase64) {
+    resizeDataURL(photoBase64, 1200, 0.85, out => { if (out && _modalEditId === null) { _modalPhoto = out; updatePkPhotoPreview(); } });
+  }
+  showModal();
+}
+
+function openEditModal(id) {
+  const p = loadPersons().find(x => x.id === id);
+  if (!p) return;
+  _modalEditId = id;
+  $('pkModalTitle').textContent = 'Kaydı Düzenle';
+  $('pkModalName').value = p.name   || '';
+  $('pkModalT1').value   = p.title1 || '';
+  $('pkModalT2').value   = p.title2 || '';
+  _modalPhoto = p.photo || '';
+  updatePkPhotoPreview();
+  showModal();
+}
+
+function showModal() {
+  const m = $('pkModal');
+  m.style.display = 'flex';
+  setTimeout(() => $('pkModalName').focus(), 80);
+  m.onclick = e => { if (e.target === m) closeModal(); };
+  ['pkModalName','pkModalT1','pkModalT2'].forEach(id => {
+    const el = $(id);
+    el.onkeydown = e => { if (e.key==='Enter') submitModal(); };
+  });
+}
+
+function closeModal() {
+  $('pkModal').style.display = 'none';
+  _modalEditId = null;
+  _modalPhoto = '';
+}
+
+function submitModal() {
+  const name   = ($('pkModalName').value || '').trim();
+  const title1 = ($('pkModalT1').value   || '').trim();
+  const title2 = ($('pkModalT2').value   || '').trim();
+  if (!name) { $('pkModalName').style.borderColor='#ef4444'; $('pkModalName').focus(); return; }
+  $('pkModalName').style.borderColor = '';
+
+  const list = loadPersons();
+  if (_modalEditId !== null) {
+    const idx = list.findIndex(p => p.id === _modalEditId);
+    if (idx >= 0) { list[idx].name = name; list[idx].title1 = title1; list[idx].title2 = title2; list[idx].photo = _modalPhoto; }
+  } else {
+    list.unshift({ id: Date.now(), name, title1, title2, photo: _modalPhoto });
+  }
+  savePersons(list);
+  closeModal();
+  renderRpList();
+}
+
+function savePerson() {
+  const name   = ($('nameField').textContent  || '').trim();
+  const title1 = ($('titleField').textContent || '').trim();
+  if (!name) { alert('Ad alanı boş olamaz.'); return; }
+  const done = (photo) => {
+    const list = loadPersons();
+    const existing = list.find(p => p.name === name);
+    if (existing) {
+      if (!existing.title1) existing.title1 = title1;
+      else if (title1 && title1 !== existing.title1 && !existing.title2) existing.title2 = title1;
+      if (!existing.photo && photo) existing.photo = photo;
+    } else {
+      list.unshift({ id: Date.now(), name, title1, title2: '', photo: photo || '' });
+    }
+    savePersons(list);
+    renderRpList();
+    const btn = document.querySelector('.rp-btn-save');
+    if (btn) { btn.textContent = '✓ Kaydedildi'; setTimeout(()=>{ btn.innerHTML='<i class=\'fa-solid fa-floppy-disk\'></i> Kaydet'; },1400); }
+  };
+  if (imgLoaded && photoBase64) resizeDataURL(photoBase64, 1200, 0.85, out => done(out));
+  else done('');
+}
+
+function setEditable(el, val) {
+  el.textContent = val || '';
+  el.dispatchEvent(new Event('input'));
+}
+
+function loadPersonTitle(name, title) {
+  setEditable($('nameField'), name);
+  setEditable($('titleField'), title);
+  [$('nameField'), $('titleField')].forEach(el => {
+    el.style.transition = 'background .3s';
+    el.style.background = 'rgba(99,102,241,.3)';
+    setTimeout(() => { el.style.background = ''; el.style.transition = ''; }, 800);
+  });
+  applyText();
+}
+
+function deletePerson(id) {
+  if (!confirm('Bu kaydı silmek istediğinizden emin misiniz?')) return;
+  savePersons(loadPersons().filter(p => p.id !== id));
+  renderRpList();
+}
+
+function esc(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+    .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+
+// Kayıt id'si ile yükle (inline onclick içinde metin taşımamak için)
+function loadById(id, n) {
+  const p = loadPersons().find(x => x.id === id);
+  if (!p) return;
+  const title = n === 2 ? (p.title2 || '') : n === 1 ? (p.title1 || '') : '';
+  loadPersonTitle(p.name, title);
+  if (p.photo) setPhotoFromDataURL(p.photo);
+}
+
+function initials(name) {
+  return (name||'').split(' ').filter(Boolean).slice(0,2).map(w=>w[0].toUpperCase()).join('') || '?';
+}
+
+function renderRpList() {
+  const all  = loadPersons();
+  const q    = (($('rpSearch') && $('rpSearch').value) || '').toLowerCase().trim();
+  const list = q ? all.filter(p =>
+    (p.name||'').toLowerCase().includes(q)   ||
+    (p.title1||'').toLowerCase().includes(q) ||
+    (p.title2||'').toLowerCase().includes(q)
+  ) : all;
+
+  const cnt = $('rp-count');
+  if (cnt) cnt.textContent = all.length + ' kişi';
+
+  const el = $('rpList');
+  if (!el) return;
+
+  if (list.length === 0) {
+    el.innerHTML = all.length === 0
+      ? `<div class="rp-empty">
+           <i class="fa-solid fa-users" style="font-size:28px;color:#334155;display:block;margin-bottom:10px;"></i>
+           Henüz kayıt yok.<br>
+           <b style="color:#6366f1;">Ekle</b> butonuna basarak<br>kişi ekleyebilirsiniz.
+         </div>`
+      : `<div class="rp-empty">
+           <i class="fa-solid fa-magnifying-glass" style="font-size:22px;color:#334155;display:block;margin-bottom:8px;"></i>
+           Arama sonucu bulunamadı.
+         </div>`;
+    return;
+  }
+
+  el.innerHTML = list.map(p => {
+    const ini = esc(initials(p.name));
+    const t1  = p.title1 || '';
+    const t2  = p.title2 || '';
+    const id  = p.id;
+
+    const titleRow = (label, n, title) => title
+      ? `<div class="pk-title-row" onclick="event.stopPropagation(); loadById(${id},${n})">
+           <span class="pt-badge">${label}</span>
+           <span class="pt-text" title="${esc(title)}">${esc(title)}</span>
+           <button class="pt-load" onclick="event.stopPropagation(); loadById(${id},${n})" title="Grafiğe yükle">
+             <i class="fa-solid fa-arrow-up-right-from-square"></i>
+           </button>
+         </div>`
+      : `<div class="pk-title-row pk-title-empty">
+           <span class="pt-badge">${label}</span>
+           <span class="pt-text-empty">boş</span>
+           <button class="pt-load pt-load-add" onclick="event.stopPropagation();openEditModal(${id})" title="Ekle">
+             <i class="fa-solid fa-plus"></i>
+           </button>
+         </div>`;
+
+    const defN = t1 ? 1 : (t2 ? 2 : 0);
+
+    return `
+    <div class="pk" id="pk-${id}">
+      <div class="pk-top" onclick="loadById(${id},${defN})" style="cursor:pointer" title="Grafiğe yükle">
+        <div class="pk-avatar"${p.photo ? ` style="background:url('${esc(p.photo)}') center/cover no-repeat;color:transparent;font-size:0;"` : ''}>${p.photo ? '' : ini}</div>
+        <div class="pk-name-wrap">
+          <div class="pk-name" title="${esc(p.name)}">${esc(p.name)}</div>
+          <div class="pk-meta">${[t1,t2].filter(Boolean).length} ünvan</div>
+        </div>
+        <div class="pk-actions">
+          <button class="pk-ico pk-ico-edit" onclick="event.stopPropagation();openEditModal(${id})" title="Düzenle">
+            <i class="fa-solid fa-pen"></i>
+          </button>
+          <button class="pk-ico pk-ico-del" onclick="event.stopPropagation();deletePerson(${id})" title="Sil">
+            <i class="fa-solid fa-trash"></i>
+          </button>
+        </div>
+      </div>
+      <div class="pk-titles">
+        ${titleRow('Ü1', 1, t1)}
+        ${titleRow('Ü2', 2, t2)}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function exportPersonsXLSX() {
+  const list = loadPersons();
+  if (!list.length) { alert('Dışa aktarılacak kayıt yok.'); return; }
+  const rows = [['Ad Soyad', 'Ünvan 1', 'Ünvan 2'], ...list.map(p => [p.name||'', p.title1||'', p.title2||''])];
+  const wb = XLSX.utils.book_new();
+  const ws = XLSX.utils.aoa_to_sheet(rows);
+  ws['!cols'] = [{wch:28},{wch:36},{wch:36}];
+  ['A1','B1','C1'].forEach(cell => { if (ws[cell]) ws[cell].s = {font:{bold:true},fill:{fgColor:{rgb:'334155'}}}; });
+  XLSX.utils.book_append_sheet(wb, ws, 'Kişi Kayıtları');
+  XLSX.writeFile(wb, 'kisi_kayitlari.xlsx');
+}
+
+function importPersonsXLSX(inp) {
+  const file = inp.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    try {
+      const wb   = XLSX.read(e.target.result, {type:'array'});
+      const ws   = wb.Sheets[wb.SheetNames[0]];
+      const rows = XLSX.utils.sheet_to_json(ws, {header:1, defval:''});
+      const firstCell = (rows[0] && rows[0][0] ? rows[0][0].toString() : '').toLowerCase().trim();
+      const HEADERS = ['ad soyad','adı soyadı','ad','isim','name','full name'];
+      const start = HEADERS.includes(firstCell) ? 1 : 0;
+      let added = 0;
+      const list = loadPersons();
+      rows.slice(start).forEach(r => {
+        const name   = (r[0]||'').toString().trim();
+        const title1 = (r[1]||'').toString().trim();
+        const title2 = (r[2]||'').toString().trim();
+        if (!name) return;
+        if (list.some(p => p.name === name)) return;
+        list.push({ id: Date.now() + added, name, title1, title2 });
+        added++;
+      });
+      savePersons(list);
+      renderRpList();
+      alert(`✓ ${added} kayıt eklendi.`);
+    } catch(err) {
+      alert('Dosya okunamadı:\n' + err.message);
+    }
+    inp.value = '';
+  };
+  reader.readAsArrayBuffer(file);
+}
+
+(function init() {
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', renderRpList);
+  } else {
+    renderRpList();
+  }
+})();
+
+// ── BG IMAGE ──
+let bgBase64=null;
+(function tryLoadDefaultBg() {
+  const img = new Image();
+  img.onload = function() {
+    const canvas = document.createElement('canvas');
+    canvas.width  = img.naturalWidth;
+    canvas.height = img.naturalHeight;
+    const ctx = canvas.getContext('2d');
+    ctx.drawImage(img, 0, 0);
+    try {
+      const b64 = canvas.toDataURL('image/jpeg', 0.92);
+      bgBase64 = b64;
+      $('bgImgLayer').style.backgroundImage = "url('" + b64 + "')";
+      applyBgStyle();
+      $('bgClearRow').style.display = 'flex';
+      $('bgFitRow').style.display   = 'flex';
+      $('bgOpRow').style.display    = 'flex';
+    } catch(e) {
+      bgBase64 = null;
+      $('bgImgLayer').style.backgroundImage = "url('background.jpg')";
+      $('bgClearRow').style.display = 'flex';
+    }
+  };
+  img.onerror = function() { };
+  img.src = 'background.jpg?' + Date.now();
+})();
+
+$('bgImgInput').addEventListener('change',function(e){
+  const f=e.target.files[0]; if(!f) return;
+  const r=new FileReader();
+  r.onload=ev=>{
+    clearBgVideo();
+    bgResetAll();
+    bgBase64=ev.target.result;
+    $('bgImgLayer').style.backgroundImage=`url('${bgBase64}')`;
+    applyBgStyle();
+    $('bgClearRow').style.display='flex';
+    $('bgFitRow').style.display='flex';
+    $('bgOpRow').style.display='flex';
+  };
+  r.readAsDataURL(f); this.value='';
+});
+// ── ARKA PLAN KADRAJ (kaydır / zoom / çevir) ──
+let bgZ=1, bgX=0, bgY=0, bgFH=false, bgFV=false;
+function bgHasMedia(){ try{ return !!(bgBase64 || bgVideoURL); }catch(e){ return !!bgBase64; } }
+function applyBgTransform(){
+  const idle = bgZ===1 && !bgX && !bgY && !bgFH && !bgFV;
+  const tr = idle ? '' : `translate(${bgX}px,${bgY}px) scale(${bgFH?-bgZ:bgZ},${bgFV?-bgZ:bgZ})`;
+  $('bgImgLayer').style.transform = tr;
+  $('bgVideo').style.transform    = tr;
+  $('bgBtnFH').classList.toggle('active', bgFH);
+  $('bgBtnFV').classList.toggle('active', bgFV);
+}
+function bgZoomAt(mx,my,d){
+  const ns=Math.min(Math.max(bgZ+d,0.2),10);
+  const cx=DESIGN_W/2, cy=DESIGN_H/2, k=ns/bgZ;
+  bgX=(mx-cx)-k*(mx-cx-bgX);
+  bgY=(my-cy)-k*(my-cy-bgY);
+  bgZ=ns; applyBgTransform();
+}
+function bgFitView(){ bgZ=1; bgX=0; bgY=0; applyBgTransform(); }
+function bgResetAll(){ bgFH=bgFV=false; bgFitView(); }
+function refreshBgMediaUI(){
+  const has=bgHasMedia();
+  $('bgFrame').classList.toggle('has-bgmedia',has);
+  $('bgCtrlRow').style.display=has?'flex':'none';
+}
+$('bgBtnIn').addEventListener('click',()=>bgZoomAt(DESIGN_W/2,DESIGN_H/2,.15));
+$('bgBtnOut').addEventListener('click',()=>bgZoomAt(DESIGN_W/2,DESIGN_H/2,-.15));
+$('bgBtnFH').addEventListener('click',()=>{ bgFH=!bgFH; applyBgTransform(); });
+$('bgBtnFV').addEventListener('click',()=>{ bgFV=!bgFV; applyBgTransform(); });
+$('bgBtnFit').addEventListener('click',bgFitView);
+$('bgBtnReset').addEventListener('click',bgResetAll);
+// Fare: kartın dışındaki boş alandan sürükle / tekerlekle zoom
+$('bgFrame').addEventListener('mousedown',e=>{
+  if(!bgHasMedia()||e.button!==0||e.target.closest('.card-wrap')) return;
+  const sx=e.clientX, sy=e.clientY, sbx=bgX, sby=bgY;
+  $('bgFrame').classList.add('bg-grabbing');
+  const mv=ev=>{ bgX=sbx+(ev.clientX-sx)/STAGE_S; bgY=sby+(ev.clientY-sy)/STAGE_S; applyBgTransform(); };
+  const up=()=>{ $('bgFrame').classList.remove('bg-grabbing'); window.removeEventListener('mousemove',mv); window.removeEventListener('mouseup',up); };
+  window.addEventListener('mousemove',mv); window.addEventListener('mouseup',up);
+  e.preventDefault();
+});
+$('bgFrame').addEventListener('wheel',e=>{
+  if(!bgHasMedia()||e.target.closest('.card-wrap')) return;
+  e.preventDefault();
+  const r=$('bgFrame').getBoundingClientRect();
+  bgZoomAt((e.clientX-r.left)/STAGE_S,(e.clientY-r.top)/STAGE_S,e.deltaY<0?.1:-.1);
+},{passive:false});
+
+function applyBgStyle(){
+  refreshBgMediaUI();
+  const layer=$('bgImgLayer');
+  const fit=$('selBgFit').value;
+  const op=$('slBgOp').value/100;
+  layer.style.backgroundSize=fit==='cover'?'cover':fit==='contain'?'contain':'100% 100%';
+  layer.style.backgroundPosition='center';
+  layer.style.opacity=op;
+  const bv=$('bgVideo');
+  bv.style.objectFit=fit==='cover'?'cover':fit==='contain'?'contain':'fill';
+  bv.style.opacity=op;
+  $('bgOpVal').textContent=$('slBgOp').value+'%';
+}
+function clearBgImg(){
+  clearBgVideo();
+  bgBase64=null;
+  $('bgImgLayer').style.backgroundImage='none';
+  ['bgClearRow','bgFitRow','bgOpRow'].forEach(id=>$(id).style.display='none');
+  bgResetAll(); refreshBgMediaUI();
+}
+
+// ── ARKA PLAN VİDEO ──
+let bgVideoURL=null, bgVideoDur=0;
+function clearBgVideo(){
+  const bv=$('bgVideo');
+  if(bgVideoURL){ try{ URL.revokeObjectURL(bgVideoURL); }catch(e){} }
+  bgVideoURL=null; bgVideoDur=0;
+  bv.pause(); bv.removeAttribute('src'); try{ bv.load(); }catch(e){}
+  bv.style.display='none';
+  $('vidNoneHint').style.display='';
+}
+$('bgVidInput').addEventListener('change',function(e){
+  const f=e.target.files[0]; this.value='';
+  if(!f||!f.type.startsWith('video/')) return;
+  clearBgVideo();
+  bgResetAll();
+  bgBase64=null; $('bgImgLayer').style.backgroundImage='none';
+  const bv=$('bgVideo');
+  bgVideoURL=URL.createObjectURL(f);
+  bv.onloadedmetadata=()=>{
+    bgVideoDur=bv.duration||0;
+    $('vidStart').value=0;
+    $('vidDur').value=(Math.round(bgVideoDur*10)/10)||10;
+  };
+  bv.src=bgVideoURL; bv.muted=true; bv.loop=true;
+  bv.style.display='block';
+  bv.play().catch(()=>{});
+  ['bgClearRow','bgFitRow','bgOpRow'].forEach(id=>$(id).style.display='flex');
+  $('vidNoneHint').style.display='none';
+  applyBgStyle();
+});
+
+// ── VİDEO DIŞA AKTARMA (canvas + MediaRecorder) ──
+let _vidCancel=false;
+function cancelVideoExport(){ _vidCancel=true; }
+function pickVideoMime(fmt){
+  if(!window.MediaRecorder) return null;
+  const mp4=['video/mp4;codecs=avc1.640028,mp4a.40.2','video/mp4;codecs=avc1,mp4a.40.2','video/mp4'];
+  const webm=['video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'];
+  for(const m of (fmt==='mp4'?mp4:webm)){ if(MediaRecorder.isTypeSupported(m)) return m; }
+  return '';
+}
+(function initVidFmt(){
+  const sel=$('selVidFmt');
+  if(pickVideoMime('mp4')){ sel.value='mp4'; }
+  else {
+    sel.options[0].textContent='MP4 (bu tarayıcıda desteklenmiyor)';
+    sel.value='webm';
+  }
+})();
+function onVidStartChange(){
+  if(!bgVideoDur) return;
+  let st=parseFloat($('vidStart').value)||0;
+  st=Math.min(Math.max(0,st),Math.max(0,bgVideoDur-0.1));
+  $('vidStart').value=st;
+  $('vidDur').value=Math.max(1,Math.round((bgVideoDur-st)*10)/10);
+  const bv=$('bgVideo'); try{ bv.currentTime=st; }catch(e){}
+}
+// CSS radial-gradient(ellipse farthest-corner) karşılığı
+function ellGrad(ctx,W,H,cxp,cyp,stops){
+  const cx=W*cxp, cy=H*cyp;
+  const rxc=Math.max(1,Math.min(cx,W-cx)), ryc=Math.max(1,Math.min(cy,H-cy));
+  const dx=Math.max(cx,W-cx), dy=Math.max(cy,H-cy);
+  const f=Math.sqrt((dx/rxc)**2+(dy/ryc)**2);
+  const rx=rxc*f, ry=ryc*f;
+  ctx.save(); ctx.translate(cx,cy); ctx.scale(rx,ry);
+  const g=ctx.createRadialGradient(0,0,0,0,0,1);
+  stops.forEach(([o,c])=>g.addColorStop(o,c));
+  ctx.fillStyle=g; ctx.fillRect(-cx/rx,-cy/ry,W/rx,H/ry);
+  ctx.restore();
+}
+
+
+// ── GİRİŞ / ÇIKIŞ ANİMASYONU (tüm kart birlikte, zoom + fade) ──
+function measureRects(rb) {
+  const rbR = rb.getBoundingClientRect();
+  const g = sel => {
+    const el = rb.querySelector(sel); if (!el) return null;
+    const r = el.getBoundingClientRect();
+    return { x:r.left-rbR.left, y:r.top-rbR.top, w:r.width, h:r.height };
+  };
+  return { card:g('#card'), photo:g('#photoPanel') };
+}
+// Fotoğraf alanındaki videoyu (kaydırma/zoom/çevirme/filtre ayarlarıyla) canvas'a çizen fonksiyon üretir
+function makePhotoVideoPainter(pv, R, ratio, rad, dir) {
+  const p = R.photo;
+  const panelBg = getComputedStyle($('photoPanel')).backgroundColor || '#1a1a2e';
+  const tintCol = $('tintColor').value, tintOp = $('slTint').value / 100;
+  const imgOp = $('slImgOp').value / 100;
+  const br = $('slBr').value, ct = $('slCt').value, sat = $('slSat').value, bl = parseFloat($('slBlur').value) || 0;
+  const s2 = scale * ratio, X = ox * ratio, Y = oy * ratio, fh = flipH, fv = flipV;
+  const filterOK = 'filter' in document.createElement('canvas').getContext('2d');
+  const tl = (dir === 'left'  || dir === 'top')    ? rad : 0;
+  const tr = (dir === 'right' || dir === 'top')    ? rad : 0;
+  const br_ = (dir === 'right' || dir === 'bottom') ? rad : 0;
+  const bl_ = (dir === 'left'  || dir === 'bottom') ? rad : 0;
+  return function (ctx) {
+    ctx.save();
+    ctx.beginPath();
+    ctx.moveTo(p.x + tl, p.y);
+    ctx.lineTo(p.x + p.w - tr, p.y);           ctx.arcTo(p.x + p.w, p.y, p.x + p.w, p.y + tr, tr);
+    ctx.lineTo(p.x + p.w, p.y + p.h - br_);    ctx.arcTo(p.x + p.w, p.y + p.h, p.x + p.w - br_, p.y + p.h, br_);
+    ctx.lineTo(p.x + bl_, p.y + p.h);          ctx.arcTo(p.x, p.y + p.h, p.x, p.y + p.h - bl_, bl_);
+    ctx.lineTo(p.x, p.y + tl);                 ctx.arcTo(p.x, p.y, p.x + tl, p.y, tl);
+    ctx.closePath(); ctx.clip();
+    ctx.fillStyle = panelBg; ctx.fillRect(p.x, p.y, p.w, p.h);
+    if (pv.readyState >= 2 && pv.videoWidth) {
+      const vw = pv.videoWidth, vh = pv.videoHeight;
+      const tx = fh ? vw * s2 : 0, ty = fv ? vh * s2 : 0;
+      ctx.save();
+      ctx.globalAlpha = ctx.globalAlpha * imgOp;
+      if (filterOK) ctx.filter = `brightness(${br}%) contrast(${ct}%) saturate(${sat}%) blur(${bl * s2}px)`;
+      ctx.translate(p.x + X + tx, p.y + Y + ty);
+      ctx.scale(fh ? -s2 : s2, fv ? -s2 : s2);
+      ctx.drawImage(pv, 0, 0);
+      ctx.restore();
+    }
+    if (tintOp > 0) {
+      ctx.globalAlpha = ctx.globalAlpha * tintOp;
+      ctx.fillStyle = tintCol; ctx.fillRect(p.x, p.y, p.w, p.h);
+    }
+    ctx.restore();
+  };
+}
+// Kart yalnızca [lead, dur-tail] aralığında görünür. ad: giriş/çıkış animasyon süresi (0 = animasyonsuz)
+function drawZoomCard(ctx, P, r, t, dur, lead, tail, ad, org) {
+  const t0 = lead, t1 = dur - tail;
+  if (t < t0 || t > t1) return;
+  let v = 1;
+  if (ad > 0) {
+    const p = Math.min(1, Math.max(0, Math.min(t - t0, t1 - t) / ad));
+    v = 1 - Math.pow(1 - p, 3);                       // easeOutCubic
+  }
+  if (v <= 0) return;
+  const s  = 0.7 + 0.3 * v;                           // %70 → %100
+  const ox = r.x + r.w / 2;
+  const oy = org === 'top' ? r.y : r.y + r.h;         // zoom noktası: kartın alt/üst kenarı
+  ctx.save();
+  ctx.globalAlpha = v;
+  ctx.translate(ox, oy); ctx.scale(s, s); ctx.translate(-ox, -oy);
+  if (P.shadow) ctx.drawImage(P.shadow, 0, 0);   // kart gölgesi
+  if (P.pre) P.pre(ctx);                          // fotoğraf alanındaki video
+  ctx.drawImage(P.ov, 0, 0);                      // kartın geri kalanı
+  ctx.restore();
+}
+
+async function exportVideo(){
+  if(!window.MediaRecorder){ alert('Tarayıcınız video kaydını desteklemiyor. Lütfen güncel Chrome veya Edge kullanın.'); return; }
+  let fmt=$('selVidFmt').value;
+  let mime=pickVideoMime(fmt);
+  if(fmt==='mp4' && !mime){
+    if(!confirm('Bu tarayıcı MP4 kaydını desteklemiyor (Chrome 126+ / Edge gerekir). WebM olarak indirilsin mi?')) return;
+    fmt='webm'; mime=pickVideoMime('webm');
+  }
+  const userInput=await promptExportName('grafik_video');
+  if(userInput===null) return;
+  const fileName=(userInput.trim()||'grafik_video').replace(/[^a-zA-Z0-9_\-ğüşıöçĞÜŞİÖÇ ]/g,'_');
+
+  const overlay=$('exportOverlay'), msg=$('exportMsg'), cancelBtn=$('exportCancel');
+  const controls=$('photoControls');
+  const photoOv=document.querySelector('.photo-overlay');
+  _vidCancel=false;
+  overlay.classList.add('on'); msg.textContent='Hazırlanıyor…'; cancelBtn.style.display='';
+  controls.style.opacity='0'; controls.style.pointerEvents='none';
+  if(photoOv) photoOv.style.opacity='0';
+  await sleep(150);
+
+  let v=null, pv2=null, ac=null, rec=null;
+  const mkVid=async(url,muted,loop)=>{
+    const el=document.createElement('video');
+    el.playsInline=true; el.preload='auto'; el.loop=loop; el.muted=muted;
+    el.style.cssText='position:fixed;left:-9999px;top:0;width:2px;height:2px;';
+    document.body.appendChild(el);
+    el.src=url;
+    await new Promise((res,rej)=>{ el.onloadeddata=res; el.onerror=()=>rej(new Error('Video okunamadı.')); });
+    return el;
+  };
+  const h2c=()=>html2canvas($('renderBox'),{
+    scale:1,useCORS:true,allowTaint:false,width:W_,height:H_,
+    backgroundColor:null,logging:false,imageTimeout:0,
+    onclone:(doc)=>{
+      [['quoteText',wMap.q],['nameField',wMap.n],['titleField',wMap.t]].forEach(([id,w])=>{
+        const el=doc.getElementById(id); if(el) el.style.fontWeight=String(w);
+      });
+    }
+  });
+  let W_=0, H_=0;
+  try{
+    const [W,H]=getResWH($('selRes').value);
+    W_=W; H_=H;
+    const fps=parseInt($('selVidFps').value)||30;
+    const hasBg=!!bgVideoURL, hasPv=!!(photoIsVideo&&photoVideoURL);
+    const startSec=hasBg?Math.min(Math.max(0,parseFloat($('vidStart').value)||0),Math.max(0,bgVideoDur-0.1)):0;
+    const dur=Math.max(1,parseFloat($('vidDur').value)||(hasBg?bgVideoDur:hasPv?photoVideoDur:0)||10);
+    const withAudio=$('cbVidAudio').checked && (hasBg||hasPv);
+    const fit=$('selBgFit').value, op=$('slBgOp').value/100;
+    const bgKx=W/$('bgFrame').offsetWidth, bgTx=bgX*bgKx, bgTy=bgY*bgKx;
+    const anim=$('cbVidAnim').checked;
+    let lead=Math.max(0,parseFloat($('vidLead').value)||0), tail=Math.max(0,parseFloat($('vidTail').value)||0);
+    if(lead+tail>dur-0.5){ const k=Math.max(0,dur-0.5)/(lead+tail); lead*=k; tail*=k; }
+    const animDur=anim ? Math.max(0.05,Math.min(parseFloat($('selVidAnimDur').value)||0.4,(dur-lead-tail)/2-0.02)) : 0;
+    const animOrg=$('selVidAnimOrg').value;
+
+    // 1) Sabit arka plan. Arka planda fotoğraf varsa tek kare olarak alınır ve doğrudan canvas'a çizilir
+    window._bgSkipped=false;
+    let bgImg=null;
+    if(!hasBg && bgBase64){
+      bgImg=await new Promise(res=>{ const im=new Image(); im.onload=()=>res(im); im.onerror=()=>res(null); im.src=bgBase64; });
+    }
+    msg.textContent='Arka plan hazırlanıyor…';
+    buildRenderBox(W,H,false,{bgOnly:true,noBgImage:!!bgImg});
+    await document.fonts.ready; await sleep(150);
+    const bgBase=await h2c();
+    $('renderBox').innerHTML='';
+    if(_vidCancel) throw new Error('__cancel__');
+
+    // 2) Kart katmanı (şeffaf zemin). Fotoğraf alanında video varsa o alan boş bırakılır
+    msg.textContent='Kart hazırlanıyor…';
+    buildRenderBox(W,H,true,{photoTransparent:hasPv});
+    const R=measureRects($('renderBox'));
+    const c0=$('renderBox').querySelector('#card');
+    const rad=parseFloat(c0.style.borderRadius)||0;
+    if(hasPv) c0.style.boxShadow='none';
+    await document.fonts.ready; await sleep(400);
+    const ov=await h2c();
+    $('renderBox').innerHTML='';
+    let shadow=null;
+    if(hasPv){
+      // gölge ayrı katman: video, gölgenin üstünde; kartın içeriği videonun üstünde kalır
+      buildRenderBox(W,H,true,{photoTransparent:true});
+      const q=s=>$('renderBox').querySelector(s);
+      q('#photoPanel').style.visibility='hidden'; q('#contentPanel').style.visibility='hidden';
+      shadow=await h2c();
+      $('renderBox').innerHTML='';
+    }
+    if(_vidCancel) throw new Error('__cancel__');
+    const dirMode=(()=>{ const m=['photo-top','photo-bottom','photo-right'].find(x=>card.classList.contains(x));
+      return {'photo-top':'top','photo-bottom':'bottom','photo-right':'right'}[m]||'left'; })();
+    const ratio=R.card.w/$('card').offsetWidth;
+
+    // 3) Kayıt için video elemanları
+    msg.textContent='Videolar hazırlanıyor…';
+    if(hasBg){ v=await mkVid(bgVideoURL,!withAudio,false); v.currentTime=startSec; }
+    if(hasPv){ pv2=await mkVid(photoVideoURL,!withAudio,true); pv2.currentTime=0; }
+    const pre=hasPv?makePhotoVideoPainter(pv2,R,ratio,rad,dirMode):null;
+
+    // 4) Canvas + akış
+    const cv=document.createElement('canvas'); cv.width=W; cv.height=H;
+    const ctx=cv.getContext('2d');
+    const stream=cv.captureStream(fps);
+    if(withAudio){
+      const AC=window.AudioContext||window.webkitAudioContext;
+      ac=new AC(); await ac.resume();
+      const dest=ac.createMediaStreamDestination();
+      [v,pv2].filter(Boolean).forEach(el=>{ ac.createMediaElementSource(el).connect(dest); }); // hoparlöre bağlanmaz
+      dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t));
+    }
+    const opts={videoBitsPerSecond:Math.round(Math.min(40e6,Math.max(4e6,10e6*(W*H)/(1920*1080))))};
+    if(mime) opts.mimeType=mime;
+    if(withAudio) opts.audioBitsPerSecond=192000;
+    rec=new MediaRecorder(stream,opts);
+    const chunks=[];
+    rec.ondataavailable=e=>{ if(e.data&&e.data.size) chunks.push(e.data); };
+    const stopped=new Promise(r=>{ rec.onstop=r; });
+
+    const draw=(el=0)=>{
+      ctx.globalAlpha=1; ctx.clearRect(0,0,W,H);
+      ctx.drawImage(bgBase,0,0);
+      const bgMedia=v||bgImg;
+      const vw=bgMedia?(v?v.videoWidth:bgImg.naturalWidth):0, vh=bgMedia?(v?v.videoHeight:bgImg.naturalHeight):0;
+      if(bgMedia && vw && vh && (!v || v.readyState>=2)){
+        let dw=W, dh=H, dx=0, dy=0;
+        if(fit!=='fill'){
+          const k=fit==='contain'?Math.min(W/vw,H/vh):Math.max(W/vw,H/vh);
+          dw=vw*k; dh=vh*k; dx=(W-dw)/2; dy=(H-dh)/2;
+        }
+        ctx.save();
+        ctx.translate(W/2+bgTx, H/2+bgTy);
+        ctx.scale(bgFH?-bgZ:bgZ, bgFV?-bgZ:bgZ);
+        ctx.translate(-W/2, -H/2);
+        ctx.globalAlpha=op; ctx.drawImage(bgMedia,dx,dy,dw,dh);
+        ctx.restore();
+      }
+      ellGrad(ctx,W,H,.5,.5,[[0,'rgba(0,0,0,0)'],[.4,'rgba(0,0,0,0)'],[1,'rgba(0,0,0,.45)']]);
+      drawZoomCard(ctx,{ov,shadow,pre},R.card,el,dur,lead,tail,animDur,animOrg);
+    };
+
+    draw();
+    rec.start(500);
+    if(v){
+      try{ await v.play(); }
+      catch(e){ throw new Error('Tarayıcı videoyu oynatmaya izin vermedi. Sayfaya bir kez tıklayıp tekrar deneyin ya da "sesi dahil et" seçeneğini kapatın.'); }
+    }
+    let pvStarted=false;
+    const t0=performance.now();
+    await new Promise(resolve=>{
+      const tick=()=>{
+        const el=(performance.now()-t0)/1000;
+        // fotoğraf alanındaki video, kart göründüğü anda başlar
+        if(pv2 && !pvStarted && el>=lead){ pvStarted=true; pv2.play().catch(()=>{}); }
+        draw(el);
+        msg.textContent='Video kaydediliyor… %'+Math.min(100,Math.round(el/dur*100))+'  (sekmeyi açık tutun)';
+        // Arka plan videosu bittiyse başlangıç noktasına sar
+        if(v && bgVideoDur && (v.ended || v.currentTime >= bgVideoDur-0.04) && el<dur-0.1){
+          v.currentTime=startSec; v.play().catch(()=>{});
+        }
+        if(_vidCancel || el>=dur) return resolve();
+        requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    });
+    if(v) v.pause();
+    if(pv2) pv2.pause();
+    if(rec.state!=='inactive') rec.stop();
+    await stopped;
+    if(!_vidCancel){
+      const type=(mime||'video/webm').split(';')[0];
+      const ext=type==='video/mp4'?'mp4':'webm';
+      downloadBlob(new Blob(chunks,{type}),`${fileName}.${ext}`);
+      if(window._bgSkipped) setTimeout(()=>alert('Not: Arka plan görseli tarayıcı güvenliği nedeniyle videoya eklenemedi.\nÇözüm: "Arka Plan Seç / Değiştir" ile görseli bir kez yeniden seçin.'),300);
+    }
+  }catch(err){
+    if(err && err.message!=='__cancel__'){
+      console.error(err);
+      alert('Video dışa aktarma hatası:\n'+(err.message||err));
+    }
+  }finally{
+    try{ if(rec && rec.state!=='inactive') rec.stop(); }catch(e){}
+    if(ac){ try{ ac.close(); }catch(e){} }
+    [v,pv2].forEach(el=>{ if(el){ el.pause(); el.remove(); } });
+    $('renderBox').innerHTML='';
+    controls.style.opacity=''; controls.style.pointerEvents='';
+    if(photoOv) photoOv.style.opacity='';
+    cancelBtn.style.display='none'; msg.textContent='Görsel oluşturuluyor…';
+    overlay.classList.remove('on');
+  }
+}
+
+// ── COLORS ──
+function hexA(hex,a){
+  const h=hex.replace('#','');
+  const n=parseInt(h.length===3?h.split('').map(c=>c+c).join(''):h,16);
+  return `rgba(${(n>>16)&255},${(n>>8)&255},${n&255},${a})`;
+}
+function applyBgGrad(){
+  const solid=$('cbSolidBg').checked;
+  const a=($('slBgPanelOp').value/100).toFixed(2);   // yalnızca panel zemini saydamlaşır, yazılar etkilenmez
+  const bg=solid?hexA($('bgSolid').value,a)
+    :`linear-gradient(${$('slBgAngle').value}deg,${hexA($('bgC1').value,a)},${hexA($('bgC2').value,a)})`;
+  $('contentPanel').style.background=bg;
+  $('bgAngleVal').textContent=$('slBgAngle').value+'°';
+  $('bgPanelOpVal').textContent=$('slBgPanelOp').value+'%';
+}
+applyBgGrad();
+
+// Fix 2: Simplified Quote background logic
+function applyQuoteBg(){
+  const op    = parseInt($('slQuoteBgOp').value) / 100;
+  const color = $('quoteBgColor') ? $('quoteBgColor').value : '#000000';
+  
+  const qBg = $('quoteBg');
+  if (qBg) {
+    qBg.style.background = color;
+    qBg.style.opacity = op.toString();
+  }
+  
+  $('quoteBgOpVal').textContent  = $('slQuoteBgOp').value + '%';
+}
+
+function applyBarColor(){
+  const solid = $('cbSolidBar').checked;
+  const angle = $('slBarAngle').value;
+  const bg    = solid ? $('barSolid').value
+                      : 'linear-gradient(' + angle + 'deg,' + $('barC1').value + ',' + $('barC2').value + ')';
+  const op    = $('slBarOp').value / 100;
+  $('nameBar').style.background = 'transparent';
+  $('nameBar').style.opacity    = '1';
+  const barBg = $('barBg');
+  if (barBg) {
+    barBg.style.background = bg;
+    barBg.style.opacity    = String(op);
+  }
+  $('barAngleVal').textContent = angle + '°';
+  $('barOpVal').textContent    = $('slBarOp').value + '%';
+}
+applyBarColor();
+
+// ── TEXT ──
+const wMap={q:700,n:800,t:400};
+function setW(f,w,btn){
+  wMap[f]=w;
+  const pre=f==='q'?'q':f==='n'?'n':'t';
+  document.querySelectorAll(`[id^="${pre}w"]`).forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active'); applyText();
+}
+function setAlign(val,btn){
+  $('quoteText').style.textAlign=val;
+  document.querySelectorAll('[id^="qa-"]').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+}
+function setVAlign(val,btn){
+  $('quoteArea').style.alignItems=val;
+  document.querySelectorAll('[id^="qv-"]').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+}
+function applyText(){
+  const q=$('quoteText'), n=$('nameField'), t=$('titleField');
+  q.style.fontFamily=$('selQFont').value;
+  q.style.fontSize=$('inpQSz').value+'px';
+  q.style.fontWeight=wMap.q;
+  q.style.lineHeight=$('slQLH').value;
+  q.style.letterSpacing=$('slQLS').value+'px';
+  q.style.color=$('qColor').value;
+  n.style.fontFamily=$('selNFont').value;
+  n.style.fontSize=$('inpNSz').value+'px';
+  n.style.fontWeight=wMap.n;
+  n.style.letterSpacing=$('slNLS').value+'px';
+  n.style.color=$('nColor').value;
+  t.style.fontFamily=$('selTFont').value;
+  t.style.fontSize=$('inpTSz').value+'px';
+  t.style.fontWeight=wMap.t;
+  t.style.marginTop=$('slTGap').value+'px';
+  t.style.color=$('tColor').value;
+  $('qLHVal').textContent=parseFloat($('slQLH').value).toFixed(2);
+  $('qLSVal').textContent=$('slQLS').value+'px';
+  $('nLSVal').textContent=$('slNLS').value+'px';
+  $('tGapVal').textContent=$('slTGap').value+'px';
+}
+applyText();
+
+// Yapıştırılan metni düz metne çevir (dış biçim/font taşınmasın)
+['quoteText','nameField','titleField'].forEach(id => {
+  $(id).addEventListener('paste', e => {
+    e.preventDefault();
+    const txt = (e.clipboardData || window.clipboardData).getData('text/plain');
+    document.execCommand('insertText', false, txt);
+  });
+});
+
+// ── PHOTO FILTERS ──
+function applyFilters(){
+  const br=$('slBr').value, ct=$('slCt').value, sat=$('slSat').value;
+  const bl=$('slBlur').value, op=$('slImgOp').value/100;
+  const fStr=`brightness(${br}%) contrast(${ct}%) saturate(${sat}%) blur(${bl}px)`;
+  [$('photoImg'),$('photoVideo')].forEach(el=>{ el.style.filter=fStr; el.style.opacity=op; });
+  $('brVal').textContent=br; $('ctVal').textContent=ct; $('satVal').textContent=sat;
+  $('blurVal').textContent=bl; $('imgOpVal').textContent=$('slImgOp').value+'%';
+}
+function applyTint(){
+  const tint=$('photoTint');
+  tint.style.background=$('tintColor').value;
+  tint.style.opacity=$('slTint').value/100;
+  $('tintVal').textContent=$('slTint').value+'%';
+}
+function applyPreset(t){
+  const p={normal:{br:100,ct:100,sat:100,bl:0},bw:{br:100,ct:110,sat:0,bl:0},
+    sepia:{br:105,ct:100,sat:50,bl:0},vivid:{br:110,ct:120,sat:160,bl:0},
+    dark:{br:65,ct:110,sat:90,bl:0},soft:{br:110,ct:85,sat:80,bl:1.5}}[t];
+  if(!p) return;
+  $('slBr').value=p.br; $('slCt').value=p.ct; $('slSat').value=p.sat; $('slBlur').value=p.bl;
+  applyFilters();
+}
+
+// ── PHOTO PAN/ZOOM ──
+const panel=$('photoPanel'), photoImg=$('photoImg'), photoVideo=$('photoVideo'), fileInp=$('fileInput');
+let imgLoaded=false, photoBase64=null;
+let photoIsVideo=false, photoVideoURL=null, photoVideoDur=0;
+const mediaW=()=>photoIsVideo?photoVideo.videoWidth:photoImg.naturalWidth;
+const mediaH=()=>photoIsVideo?photoVideo.videoHeight:photoImg.naturalHeight;
+let scale=1, ox=0, oy=0, flipH=false, flipV=false, lastPW=0;
+let dragging=false, sx,sy,sox,soy;
+
+function applyTransform(){
+  const sw=flipH?-scale:scale, sh=flipV?-scale:scale;
+  const tx=flipH?mediaW()*scale:0, ty=flipV?mediaH()*scale:0;
+  const tr=`translate(${ox+tx}px,${oy+ty}px) scale(${sw},${sh})`;
+  photoImg.style.transform=tr; photoVideo.style.transform=tr;
+  lastPW=panel.offsetWidth;
+}
+function fitCover(){
+  const pw=panel.offsetWidth, ph=panel.offsetHeight;
+  const mw=mediaW(), mh=mediaH(); if(!mw||!mh) return;
+  scale=Math.max(pw/mw, ph/mh);
+  ox=(pw-mw*scale)/2; oy=(ph-mh*scale)/2;
+  applyTransform();
+}
+function zoomAt(cx,cy,d){
+  const ns=Math.min(Math.max(scale+d,0.1),10);
+  const ix=(cx-ox)/scale, iy=(cy-oy)/scale;
+  scale=ns; ox=cx-ix*scale; oy=cy-iy*scale; applyTransform();
+}
+function clearPhotoVideo(){
+  if(photoVideoURL){ try{ URL.revokeObjectURL(photoVideoURL); }catch(e){} }
+  photoVideoURL=null; photoIsVideo=false; photoVideoDur=0;
+  photoVideo.pause(); photoVideo.removeAttribute('src'); try{ photoVideo.load(); }catch(e){}
+  photoVideo.style.display='none';
+}
+function setPhotoFromVideoFile(file){
+  clearPhotoVideo();
+  photoBase64=null; photoImg.removeAttribute('src'); photoImg.style.display='none';
+  photoVideoURL=URL.createObjectURL(file); photoIsVideo=true;
+  photoVideo.onloadedmetadata=()=>{
+    photoVideoDur=photoVideo.duration||0;
+    photoVideo.style.display='block'; imgLoaded=true;
+    panel.classList.remove('empty'); panel.classList.add('has-img');
+    fitCover();
+    if(!bgVideoURL) $('vidDur').value=(Math.round(photoVideoDur*10)/10)||10;
+  };
+  photoVideo.src=photoVideoURL; photoVideo.muted=true; photoVideo.loop=true;
+  photoVideo.play().catch(()=>{});
+}
+function setPhotoFromDataURL(b64){
+  clearPhotoVideo();
+  photoBase64=b64;
+  photoImg.onload=()=>{
+    photoImg.style.display='block'; imgLoaded=true;
+    panel.classList.remove('empty'); panel.classList.add('has-img');
+    fitCover();
+  };
+  photoImg.src=b64;
+}
+function loadFile(file){
+  if(!file) return;
+  if(file.type.startsWith('video/')){ setPhotoFromVideoFile(file); return; }
+  if(!file.type.startsWith('image/')) return;
+  const r=new FileReader();
+  r.onload=ev=>setPhotoFromDataURL(ev.target.result);
+  r.readAsDataURL(file);
+}
+fileInp.addEventListener('change',e=>{ loadFile(e.target.files[0]); fileInp.value=''; });
+panel.addEventListener('click',e=>{
+  if(dragging) return;
+  if(e.target.closest('.photo-controls')) return;
+  if(!imgLoaded) fileInp.click();
+});
+panel.addEventListener('dragover',e=>{ e.preventDefault(); panel.classList.add('drag-over'); });
+panel.addEventListener('dragleave',()=>panel.classList.remove('drag-over'));
+panel.addEventListener('drop',e=>{ e.preventDefault(); panel.classList.remove('drag-over'); loadFile(e.dataTransfer.files[0]); });
+panel.addEventListener('mousedown',e=>{
+  if(!imgLoaded||e.target.closest('.photo-controls')) return;
+  dragging=false; sx=e.clientX; sy=e.clientY; sox=ox; soy=oy;
+  panel.classList.add('grabbing');
+  const mv=ev=>{ const dx=(ev.clientX-sx)/STAGE_S,dy=(ev.clientY-sy)/STAGE_S; if(Math.abs(dx)+Math.abs(dy)>3) dragging=true; ox=sox+dx; oy=soy+dy; applyTransform(); };
+  const up=()=>{ panel.classList.remove('grabbing'); window.removeEventListener('mousemove',mv); window.removeEventListener('mouseup',up); setTimeout(()=>{dragging=false;},0); };
+  window.addEventListener('mousemove',mv); window.addEventListener('mouseup',up); e.preventDefault();
+});
+panel.addEventListener('wheel',e=>{ if(!imgLoaded) return; e.preventDefault(); const r=panel.getBoundingClientRect(); zoomAt((e.clientX-r.left)/STAGE_S,(e.clientY-r.top)/STAGE_S,e.deltaY<0?.1:-.1); },{passive:false});
+
+$('btnZoomIn').addEventListener('click',e=>{ e.stopPropagation(); zoomAt(panel.offsetWidth/2,panel.offsetHeight/2,.15); });
+$('btnZoomOut').addEventListener('click',e=>{ e.stopPropagation(); zoomAt(panel.offsetWidth/2,panel.offsetHeight/2,-.15); });
+$('btnFlipH').addEventListener('click',e=>{ e.stopPropagation(); flipH=!flipH; e.currentTarget.classList.toggle('active'); applyTransform(); });
+$('btnFlipV').addEventListener('click',e=>{ e.stopPropagation(); flipV=!flipV; e.currentTarget.classList.toggle('active'); applyTransform(); });
+$('btnReset').addEventListener('click',e=>{
+  e.stopPropagation(); flipH=flipV=false;
+  $('btnFlipH').classList.remove('active'); $('btnFlipV').classList.remove('active');
+  fitCover();
+});
+
+// Panel boyutu değişince (pencere, marj, foto genişliği) kadrajı orantılı koru
+if (window.ResizeObserver) {
+  new ResizeObserver(() => {
+    if (!imgLoaded || !lastPW) return;
+    const w = panel.offsetWidth; if (!w) return;
+    const k = w / lastPW;
+    if (Math.abs(k - 1) < 0.001) return;
+    ox *= k; oy *= k; scale *= k;
+    applyTransform();
+  }).observe(panel);
+}
+
+// ── ASPECT RATIO ──
+const RATIOS={'1920x1080':56.25,'3840x2160':56.25,'1280x720':56.25,'1080x1080':100,'1080x1920':177.78,'custom':56.25};
+function getRatioPct(v){
+  if(v==='custom'){
+    const w=parseInt($('cusW').value)||1920, h=parseInt($('cusH').value)||1080;
+    return h/w*100;
+  }
+  return RATIOS[v]??56.25;
+}
+// Sahne tasarım boyutu: uzun kenar 1920px (render çözünürlüğü ile aynı oran)
+let STAGE_S = 1, DESIGN_W = 1920, DESIGN_H = 1080;
+function getResWH(v){
+  if(v==='custom') return [parseInt($('cusW').value)||1920, parseInt($('cusH').value)||1080];
+  return v.split('x').map(Number);
+}
+function fitStage(){
+  const area = document.querySelector('.canvas-area');
+  const st = $('bgAspect');
+  if(!area || !st) return;
+  const aw = Math.max(50, area.clientWidth  - 32);
+  const ah = Math.max(50, area.clientHeight - 32);
+  STAGE_S = Math.min(aw / DESIGN_W, ah / DESIGN_H);
+  st.style.transform    = 'scale(' + STAGE_S + ')';
+  st.style.marginRight  = (DESIGN_W * (STAGE_S - 1)) + 'px';
+  st.style.marginBottom = (DESIGN_H * (STAGE_S - 1)) + 'px';
+}
+function onResChange(v){
+  $('customRow').style.display=v==='custom'?'flex':'none';
+  const [W,H] = getResWH(v);
+  const k = 1920 / Math.max(W,H);
+  DESIGN_W = Math.round(W*k); DESIGN_H = Math.round(H*k);
+  $('bgAspect').style.width  = DESIGN_W + 'px';
+  $('bgAspect').style.height = DESIGN_H + 'px';
+  const pct=(DESIGN_H/DESIGN_W*100).toFixed(4)+'%';
+  $('cardAspect').style.paddingTop=pct;
+  fitStage();
+  if(imgLoaded) setTimeout(fitCover,350);
+}
+window.addEventListener('resize', fitStage);
+if (window.ResizeObserver) new ResizeObserver(fitStage).observe(document.querySelector('.canvas-area'));
+onResChange($('selRes').value);
+
+// ── FORMAT ──
+let exportFmt='png';
+function setFmt(f,btn){
+  exportFmt=f;
+  document.querySelectorAll('[id^="fmt"]').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  $('qualRow').style.display=f==='png'?'none':'flex';
+}
+
+// ── EXPORT ──
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const canvasToBlob = (c,t,q) => new Promise(r => c.toBlob(r,t,q));
+
+// Fotoğraf filtrelerini piksellere işle (html2canvas CSS filter'ı desteklemiyor)
+function bakePhoto() {
+  try {
+    const f = photoImg.style.filter || '';
+    if (!f || /^brightness\(100%\) contrast\(100%\) saturate\(100%\) blur\(0(px)?\)$/.test(f.trim())) return null;
+    const c = document.createElement('canvas');
+    c.width = photoImg.naturalWidth; c.height = photoImg.naturalHeight;
+    const g = c.getContext('2d');
+    if (!('filter' in g)) return null;      // Safari: desteklenmiyor
+    g.filter = f;
+    g.drawImage(photoImg, 0, 0);
+    return c.toDataURL('image/jpeg', 0.95);
+  } catch (e) { console.warn('bakePhoto:', e); return null; }
+}
+
+function buildRenderBox(W, H, cardOnly, opt) {
+  opt = opt || {};
+  const rb = $('renderBox');
+  rb.innerHTML = '';
+  rb.style.width    = W + 'px';
+  rb.style.height   = H + 'px';
+  rb.style.position = 'fixed';
+  rb.style.left     = '-9999px';
+  rb.style.top      = '0';
+  rb.style.overflow = 'hidden';
+
+  const bgFrame = $('bgFrame');
+  const cpanel  = $('contentPanel');
+
+  // Önizlemedeki .bg-frame zeminini (radyal gradyan) birebir kullan
+  if (cardOnly) {
+    rb.style.backgroundColor = 'transparent';
+    rb.style.backgroundImage = 'none';
+  } else {
+    const cbg = getComputedStyle(bgFrame).backgroundColor;
+    rb.style.backgroundColor = (cbg && cbg !== 'rgba(0, 0, 0, 0)') ? cbg : '#0b1728';
+    const frameBgImg = getComputedStyle(bgFrame).backgroundImage;
+    rb.style.backgroundImage = (frameBgImg && frameBgImg !== 'none') ? frameBgImg : 'none';
+  }
+
+  // Fix 1: Properly clone background image into render box
+  const layer = $('bgImgLayer');
+  let currentBg = layer.style.backgroundImage;
+  // Arka plan video ise, görsel dışa aktarmada videonun o anki karesi kullanılır
+  const bvEl = $('bgVideo');
+  if (!cardOnly && !opt.bgOnly && bgVideoURL && bvEl.readyState >= 2 && bvEl.videoWidth) {
+    try {
+      const c = document.createElement('canvas');
+      c.width = bvEl.videoWidth; c.height = bvEl.videoHeight;
+      c.getContext('2d').drawImage(bvEl, 0, 0);
+      currentBg = 'url(' + c.toDataURL('image/jpeg', 0.92) + ')';
+    } catch (e) { console.warn('video karesi alınamadı:', e); }
+  }
+  // data:/blob: dışındaki görseller (örn. file:// background.jpg) tuvali kirletir → dahil etme
+  const bgSafe = /^url\(\s*["']?(data:|blob:)/i.test(currentBg || '');
+  if (!cardOnly && currentBg && currentBg !== 'none' && !bgSafe) window._bgSkipped = true;
+  if (!cardOnly && !opt.noBgImage && currentBg && currentBg !== 'none' && bgSafe) {
+    const fitVal = $('selBgFit') ? $('selBgFit').value : 'cover';
+    const bgSize = fitVal === 'contain' ? 'contain' : fitVal === 'fill' ? '100% 100%' : 'cover';
+    const bgOp   = $('slBgOp') ? parseFloat($('slBgOp').value) / 100 : 1;
+
+    const bgImgDiv = document.createElement('div');
+    bgImgDiv.style.cssText = [
+      'position:absolute',
+      'inset:0',
+      'z-index:0',
+      'pointer-events:none',
+      `background-image:${currentBg}`,
+      `background-size:${bgSize}`,
+      'background-position:center',
+      'background-repeat:no-repeat',
+      `opacity:${bgOp}`
+    ].join(';');
+    {
+      const kx = W / bgFrame.offsetWidth;
+      if (bgZ !== 1 || bgX || bgY || bgFH || bgFV) {
+        bgImgDiv.style.transform = `translate(${bgX * kx}px,${bgY * kx}px) scale(${bgFH ? -bgZ : bgZ},${bgFV ? -bgZ : bgZ})`;
+      }
+    }
+    rb.appendChild(bgImgDiv);
+  }
+
+  // Önizlemedeki vinyet katmanı (.bg-frame::after)
+  if (!cardOnly && !opt.bgOnly) {
+    const vig = document.createElement('div');
+    vig.style.cssText = 'position:absolute;inset:0;z-index:0;pointer-events:none;' +
+      'background:radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,.45) 100%)';
+    rb.appendChild(vig);
+  }
+
+  if (opt.bgOnly) return rb;
+
+  const cardOrig  = $('card');
+  const cardClone = cardOrig.cloneNode(true);
+
+  if (opt.noBgImage) {
+    // güvenli mod: data:/blob: olmayan tüm görselleri çıkar
+    cardClone.querySelectorAll('img').forEach(im => {
+      if (im.getAttribute('src') && !/^(data|blob):/i.test(im.getAttribute('src'))) im.remove();
+    });
+  }
+
+  cardClone.querySelectorAll('[contenteditable]').forEach(el => {
+    el.removeAttribute('contenteditable');
+    el.removeAttribute('data-ph');
+  });
+
+  const pc = cardClone.querySelector('.photo-controls');
+  if (pc) pc.style.display = 'none';
+  const po = cardClone.querySelector('.photo-overlay');
+  if (po) po.style.display = 'none';
+  const tint = cardClone.querySelector('#photoTint');
+  if (tint) tint.style.opacity = $('photoTint').style.opacity || '0';
+
+  if (imgLoaded && photoBase64) {
+    const imgEl = cardClone.querySelector('#photoImg');
+    if (imgEl) {
+      imgEl.src = photoBase64; imgEl.style.display = 'block';
+      // html2canvas CSS filter desteklemez → filtreyi canvas'a önceden uygula
+      const baked = bakePhoto();
+      if (baked) { imgEl.src = baked; imgEl.style.filter = 'none'; }
+    }
+  }
+
+  // Fotoğraf alanındaki video: html2canvas video çizemez
+  const pvClone = cardClone.querySelector('#photoVideo');
+  if (pvClone) pvClone.style.display = 'none';
+  if (photoIsVideo) {
+    const imgEl = cardClone.querySelector('#photoImg');
+    const ppClone = cardClone.querySelector('#photoPanel');
+    if (opt.photoTransparent) {
+      // video kare kare canvas'a çizilecek; kartta yalnızca boş (şeffaf) alan kalsın
+      if (imgEl) imgEl.style.display = 'none';
+      if (tint) tint.style.display = 'none';
+      if (ppClone) ppClone.style.background = 'transparent';
+    } else if (imgEl && photoVideo.videoWidth) {
+      // sabit imaj çıktısı: videonun o anki karesi
+      try {
+        const c = document.createElement('canvas');
+        c.width = photoVideo.videoWidth; c.height = photoVideo.videoHeight;
+        const g = c.getContext('2d');
+        if ('filter' in g) g.filter = photoVideo.style.filter || 'none';
+        g.drawImage(photoVideo, 0, 0);
+        imgEl.src = c.toDataURL('image/jpeg', 0.95);
+        imgEl.style.display = 'block'; imgEl.style.filter = 'none';
+      } catch (e) { console.warn('foto video karesi alınamadı:', e); }
+    }
+  }
+
+  const cpClone = cardClone.querySelector('#contentPanel') || cardClone.querySelector('.content-panel');
+  if (cpClone && cpanel.style.background) {
+    cpClone.style.background = cpanel.style.background;
+  }
+
+  const origW  = cardOrig.offsetWidth;
+  const scaleX = W / bgFrame.offsetWidth;
+  const scaleY = H / bgFrame.offsetHeight;
+  const bfR    = bgFrame.getBoundingClientRect();
+  const cardR  = cardOrig.getBoundingClientRect();
+  const relX   = ((cardR.left - bfR.left) / STAGE_S) * scaleX;
+  const relY   = ((cardR.top  - bfR.top)  / STAGE_S) * scaleY;
+  const cardW  = (cardR.width  / STAGE_S) * scaleX;
+  const cardH  = (cardR.height / STAGE_S) * scaleY;
+
+  cardClone.style.cssText += [
+    'position:absolute',
+    'left:'         + relX + 'px',
+    'top:'          + relY + 'px',
+    'width:'        + cardW + 'px',
+    'height:'       + cardH + 'px',
+    'transform:none',
+    'margin:0',
+    'z-index:1',
+    'border-radius:' + ((parseFloat(cardOrig.style.borderRadius) || 14) * (cardW / origW)) + 'px',
+  ].join(';');
+
+  const ratio = cardW / origW;
+  cardClone.querySelectorAll('*').forEach(el => {
+    const fs = parseFloat(el.style.fontSize);
+    if (fs) el.style.fontSize = (fs * ratio) + 'px';
+    const ls = parseFloat(el.style.letterSpacing);
+    if (ls) el.style.letterSpacing = (ls * ratio) + 'px';
+    const mt = parseFloat(el.style.marginTop);
+    if (mt) el.style.marginTop = (mt * ratio) + 'px';
+    const pad = el.style.padding;
+    if (pad) {
+      el.style.padding = pad.replace(/(\d+\.?\d*)px/g,
+        (_, n) => (parseFloat(n) * ratio) + 'px');
+    }
+  });
+
+  // Fotoğraf kadrajını export ölçeğine çevir (önizleme pikselleri → export pikselleri)
+  {
+    const imgEl = cardClone.querySelector('#photoImg');
+    if (imgEl && imgLoaded) {
+      const s2 = scale * ratio, X = ox * ratio, Y = oy * ratio;
+      const tx = flipH ? mediaW() * s2 : 0;
+      const ty = flipV ? mediaH() * s2 : 0;
+      imgEl.style.transform =
+        `translate(${X + tx}px,${Y + ty}px) scale(${flipH ? -s2 : s2},${flipV ? -s2 : s2})`;
+    }
+  }
+
+  // clamp()/vw ile gelen padding, köşe ve boşlukları önizlemedeki gerçek değerden ölçekle
+  const px4 = (cs, keys) => keys.map(k => ((parseFloat(cs[k]) || 0) * ratio) + 'px').join(' ');
+  const cloneBar = cardClone.querySelector('#nameBar');
+  if (cloneBar) {
+    const cs = getComputedStyle($('nameBar'));
+    cloneBar.style.borderRadius = px4(cs, ['borderTopLeftRadius','borderTopRightRadius','borderBottomRightRadius','borderBottomLeftRadius']);
+    cloneBar.style.padding      = px4(cs, ['paddingTop','paddingRight','paddingBottom','paddingLeft']);
+  }
+  const cloneQA = cardClone.querySelector('#quoteArea');
+  if (cloneQA) {
+    const cs = getComputedStyle($('quoteArea'));
+    cloneQA.style.padding = px4(cs, ['paddingTop','paddingRight','paddingBottom','paddingLeft']);
+    cloneQA.style.top     = (parseFloat(cs.top)    * ratio) + 'px';
+    cloneQA.style.bottom  = (parseFloat(cs.bottom) * ratio) + 'px';
+  }
+
+  // fontWeight clone'da kaybolabilir — tüm metin alanlarına explicit uygula
+  const fwMap = [
+    { sel: '#quoteText', fw: wMap.q },
+    { sel: '#nameField', fw: wMap.n },
+    { sel: '#titleField', fw: wMap.t },
+  ];
+  fwMap.forEach(({ sel, fw }) => {
+    const el = cardClone.querySelector(sel);
+    if (el) el.style.fontWeight = String(fw);
+  });
+
+  // fontFamily de explicit uygula (html2canvas font yükleme sorunu için)
+  const ffMap = [
+    { sel: '#quoteText', ff: $('selQFont').value },
+    { sel: '#nameField', ff: $('selNFont').value },
+    { sel: '#titleField', ff: $('selTFont').value },
+  ];
+  ffMap.forEach(({ sel, ff }) => {
+    const el = cardClone.querySelector(sel);
+    if (el) el.style.fontFamily = ff;
+  });
+
+  rb.appendChild(cardClone);
+  return rb;
+}
+
+async function exportImg() {
+  const defaultName = 'grafik_export';
+  const userInput = await promptExportName(defaultName);
+  if (userInput === null) return;
+  const fileName = (userInput.trim() || defaultName).replace(/[^a-zA-Z0-9_\-ğüşıöçĞÜŞİÖÇ ]/g, '_');
+
+  const overlay  = $('exportOverlay');
+  const controls = $('photoControls');
+  const photoOv  = document.querySelector('.photo-overlay');
+
+  overlay.classList.add('on');
+  $('exportMsg').textContent = 'Görsel oluşturuluyor…'; $('exportCancel').style.display = 'none';
+  controls.style.opacity = '0'; controls.style.pointerEvents = 'none';
+  if (photoOv) photoOv.style.opacity = '0';
+  await sleep(150);
+
+  try {
+    const resVal = $('selRes').value;
+    let W, H;
+    if (resVal === 'custom') { W = parseInt($('cusW').value)||1920; H = parseInt($('cusH').value)||1080; }
+    else { [W, H] = resVal.split('x').map(Number); }
+    const quality = parseInt($('slQuality').value) / 100;
+    const mime    = exportFmt==='png' ? 'image/png' : exportFmt==='webp' ? 'image/webp' : 'image/jpeg';
+    const ext     = exportFmt==='png' ? 'png'       : exportFmt==='webp' ? 'webp'       : 'jpg';
+
+    window._bgSkipped = false;
+    const renderOnce = async (noBg) => {
+      buildRenderBox(W, H, false, { noBgImage: noBg });
+      await document.fonts.ready;
+      await sleep(400);
+      return html2canvas($('renderBox'), {
+        scale          : 1,
+        useCORS        : true,
+        allowTaint     : false,
+        width          : W,
+        height         : H,
+        backgroundColor: null,
+        logging        : false,
+        imageTimeout   : 0,
+        onclone        : (doc) => {
+          [{ id:'quoteText', w:String(wMap.q) }, { id:'nameField', w:String(wMap.n) }, { id:'titleField', w:String(wMap.t) }]
+            .forEach(({ id, w }) => { const el = doc.getElementById(id); if (el) el.style.fontWeight = w; });
+        }
+      });
+    };
+    let cv = await renderOnce(false);
+    let blob;
+    try {
+      blob = await canvasToBlob(cv, mime, quality);
+    } catch (e) {
+      // Tarayıcı kirli tuval nedeniyle kaydetmeyi reddetti → arka plan görselini çıkarıp tekrar dene
+      if (/taint|security|insecure/i.test((e && (e.message || e.name)) || '')) {
+        window._bgSkipped = true;
+        cv = await renderOnce(true);
+        blob = await canvasToBlob(cv, mime, quality);
+      } else { throw e; }
+    }
+    downloadBlob(blob, `${fileName}.${ext}`);
+    if (window._bgSkipped) setTimeout(() => alert('Not: Arka plan görseli tarayıcı güvenliği nedeniyle çıktıya eklenemedi.\nÇözüm: "Arka Plan Seç / Değiştir" ile görseli bir kez yeniden seçin.'), 300);
+
+  } catch(err) {
+    console.error(err);
+    alert('Dışa aktarma hatası:\n' + err.message);
+  }
+
+  $('renderBox').innerHTML = '';
+  controls.style.opacity = ''; controls.style.pointerEvents = '';
+  if (photoOv) photoOv.style.opacity = '';
+  overlay.classList.remove('on');
+}
+
+function promptExportName(defaultVal) {
+  return new Promise(resolve => {
+    const old = $('exportNameModal');
+    if (old) old.remove();
+
+    const modal = document.createElement('div');
+    modal.id = 'exportNameModal';
+    modal.style.cssText = 'position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,.75);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;';
+    modal.innerHTML = `
+      <div style="background:#1e293b;border:1px solid #334155;border-radius:14px;width:360px;max-width:94vw;padding:22px;box-shadow:0 24px 60px rgba(0,0,0,.6);display:flex;flex-direction:column;gap:16px;">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <i class="fa-solid fa-file-image" style="color:#22c55e;font-size:16px;"></i>
+          <span style="font-size:13px;font-weight:700;color:#e2e8f0;flex:1;">Görsel Adı</span>
+          <button id="enClose" style="background:none;border:none;color:#64748b;font-size:16px;cursor:pointer;padding:2px 6px;">✕</button>
+        </div>
+        <div>
+          <label style="font-size:10px;font-weight:700;color:#64748b;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:6px;">Dosya adını girin (opsiyonel)</label>
+          <input id="enInput" type="text" placeholder="${defaultVal}" value="${defaultVal}"
+            style="width:100%;background:#0f172a;border:1px solid #334155;color:#e2e8f0;border-radius:8px;padding:8px 11px;font-size:12.5px;outline:none;font-family:inherit;box-sizing:border-box;">
+          <div style="font-size:9.5px;color:#475569;margin-top:5px;">Boş bırakırsanız varsayılan isim kullanılır</div>
+        </div>
+        <div style="display:flex;gap:8px;">
+          <button id="enCancel" style="flex:1;padding:8px;border-radius:8px;border:none;background:#334155;color:#94a3b8;font-size:12px;font-weight:600;cursor:pointer;">İptal</button>
+          <button id="enOk" style="flex:2;padding:8px;border-radius:8px;border:none;background:linear-gradient(135deg,#22c55e,#15803d);color:#fff;font-size:12px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:5px;">
+            <i class="fa-solid fa-download"></i> İndir
+          </button>
+        </div>
+      </div>`;
+    document.body.appendChild(modal);
+
+    const inp = $('enInput');
+    setTimeout(() => { inp.select(); inp.focus(); }, 80);
+
+    const ok = () => { const v = inp.value; modal.remove(); resolve(v); };
+    const cancel = () => { modal.remove(); resolve(null); };
+
+    $('enOk').onclick     = ok;
+    $('enCancel').onclick = cancel;
+    $('enClose').onclick  = cancel;
+    modal.onclick = e => { if (e.target === modal) cancel(); };
+    inp.onkeydown = e => { if (e.key === 'Enter') ok(); if (e.key === 'Escape') cancel(); };
+  });
+}
+
+// ════════════════════════════════════════
+// HELP SYSTEM
+// ════════════════════════════════════════
+const HELP_PAGES = {
+  welcome: {
+    title: 'Genel Bakış',
+    icon: 'fa-house',
+    iconClass: 'ic-blue',
+    html: `
+      <div class="hs-title">
+        <div class="hs-title-icon ic-blue"><i class="fa-solid fa-photo-film"></i></div>
+        <div><h3>Grafik Şablon 2025</h3><p>Profesyonel haber görseli üretim aracı</p></div>
+      </div>
+      <div class="h-highlight">
+        <i class="fa-solid fa-lightbulb"></i>
+        <p>Sol panelde sekmeler arasında gezerek düzen, fotoğraf, metin, renk ve dışa aktarma ayarlarını yapın. Sağ panelden kişi kayıtlarını yönetin.</p>
+      </div>
+      <div style="height:8px;"></div>
+      <div class="h-steps">
+        <div class="h-step"><div class="h-step-num">1</div><div class="h-step-txt"><b>Düzen seçin</b><span>Sol panel → Düzen sekmesinden yerleşim ve boyut ayarlarını yapın.</span></div></div>
+        <div class="h-step"><div class="h-step-num">2</div><div class="h-step-txt"><b>Fotoğraf yükleyin</b><span>Fotoğraf paneline tıklayın ya da dosyayı sürükleyip bırakın.</span></div></div>
+        <div class="h-step"><div class="h-step-num">3</div><div class="h-step-txt"><b>Metni düzenleyin</b><span>Önizlemede doğrudan yazı alanına tıklayıp yazın. Metin sekmesinden font ve boyut ayarlayın.</span></div></div>
+        <div class="h-step"><div class="h-step-num">4</div><div class="h-step-txt"><b>Kişiyi seçin</b><span>Sağ panelden kayıtlı kişiye tıklayarak adı ve ünvanı anında yükleyin.</span></div></div>
+        <div class="h-step"><div class="h-step-num">5</div><div class="h-step-txt"><b>Görseli indirin</b><span>Aktar sekmesinden çözünürlük ve format seçip "Görseli İndir" butonuna basın.</span></div></div>
+      </div>
+      <div style="height:4px;"></div>
+      <div class="h-tip">
+        <div class="h-tip-ic ic-purple"><i class="fa-solid fa-cloud-arrow-down"></i></div>
+        <div class="h-tip-txt"><b>Kayıtlarınızı yedekleyin</b><span>Sağ paneldeki Excel butonuyla kişi kayıtlarınızı .xlsx olarak indirin; İçe Aktar ile geri yükleyin.</span></div>
+      </div>`
+  },
+  layout: {
+    title: 'Düzen & Boyut',
+    icon: 'fa-table-columns',
+    iconClass: 'ic-cyan',
+    html: `
+      <div class="hs-title">
+        <div class="hs-title-icon ic-cyan"><i class="fa-solid fa-table-columns"></i></div>
+        <div><h3>Düzen & Boyut Ayarları</h3><p>Kart yapısını ve oranları kontrol edin</p></div>
+      </div>
+      <div class="h-tip"><div class="h-tip-ic ic-blue"><i class="fa-solid fa-table-columns"></i></div><div class="h-tip-txt"><b>Yerleşim Düzeni</b><span>Fotoğrafı Sol, Sağ, Üst veya Alt konumuna taşıyın. Değişiklik anlık önizlemede yansır.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-cyan"><i class="fa-solid fa-id-card"></i></div><div class="h-tip-txt"><b>Ad / Ünvan Konumu</b><span>Ad barını Sol Üst, Sağ Üst, Sol Alt veya Sağ Alt konumuna yerleştirin. Ünvan alanını ayrıca gösterip gizleyebilirsiniz.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-green"><i class="fa-solid fa-expand"></i></div><div class="h-tip-txt"><b>Kart Marjini</b><span>"Bağlı" seçeneğiyle tüm kenarlar birlikte hareket eder. Bağlantıyı kaldırıp her kenarı ayrı ayarlayabilirsiniz.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-yellow"><i class="fa-solid fa-arrows-left-right"></i></div><div class="h-tip-txt"><b>Fotoğraf Genişliği</b><span>Sol/sağ yerleşimde fotoğraf panelinin genişliğini %20–70 arasında ayarlayın.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-purple"><i class="fa-solid fa-vector-square"></i></div><div class="h-tip-txt"><b>Kart & Bar Köşeleri</b><span>Kart köşe yarıçapını 0 (keskin) ile 32 px, bar köşesini 0–60 px arasında ayarlayın.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-orange"><i class="fa-solid fa-panorama"></i></div><div class="h-tip-txt"><b>Arka Plan Görseli</b><span>background.jpg otomatik yüklenir. "Arka Plan Seç" ile değiştirebilir, opaklık ve yerleşim modunu (Cover / Contain / Esnet) ayarlayabilirsiniz.</span></div></div>`
+  },
+  photo: {
+    title: 'Fotoğraf',
+    icon: 'fa-image',
+    iconClass: 'ic-green',
+    html: `
+      <div class="hs-title">
+        <div class="hs-title-icon ic-green"><i class="fa-solid fa-image"></i></div>
+        <div><h3>Fotoğraf Düzenleme</h3><p>Yükle, konumlandır ve efekt uygula</p></div>
+      </div>
+      <div class="h-tip"><div class="h-tip-ic ic-blue"><i class="fa-solid fa-camera"></i></div><div class="h-tip-txt"><b>Fotoğraf Yükleme</b><span>Fotoğraf alanına tıklayın veya dosyayı sürükleyip bırakın. JPG, PNG ve WebP formatları desteklenir.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-green"><i class="fa-solid fa-magnifying-glass-plus"></i></div><div class="h-tip-txt"><b>Zoom & Pan</b><span>Fare tekerleğiyle yakınlaştırın/uzaklaştırın. Fotoğrafı tutup sürükleyerek konumlandırın. Sağ alt köşedeki butonlar da kullanılabilir.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-yellow"><i class="fa-solid fa-left-right"></i></div><div class="h-tip-txt"><b>Çevirme</b><span>Yatay veya dikey olarak aynalayın. Sıfırla butonu orijinal konuma döndürür.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-purple"><i class="fa-solid fa-wand-magic-sparkles"></i></div><div class="h-tip-txt"><b>Filtreler</b><span>Fotoğraf sekmesinden Parlaklık, Kontrast, Doygunluk, Bulanıklık ve Opaklık ayarlayın.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-orange"><i class="fa-solid fa-camera"></i></div><div class="h-tip-txt"><b>Hazır Efektler</b><span>Normal, Siyah-Beyaz, Sepya, Canlı, Koyu ve Yumuşak efektlerden birini tek tıkla uygulayın.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-cyan"><i class="fa-solid fa-droplet"></i></div><div class="h-tip-txt"><b>Renk Tonu</b><span>Fotoğrafa renk overlay ekleyin. Rengi seçin ve yoğunluğu kaydırıcıyla ayarlayın.</span></div></div>`
+  },
+  text: {
+    title: 'Metin',
+    icon: 'fa-font',
+    iconClass: 'ic-yellow',
+    html: `
+      <div class="hs-title">
+        <div class="hs-title-icon ic-yellow"><i class="fa-solid fa-font"></i></div>
+        <div><h3>Metin Ayarları</h3><p>Font, boyut, hizalama ve renk</p></div>
+      </div>
+      <div class="h-tip"><div class="h-tip-ic ic-blue"><i class="fa-solid fa-i-cursor"></i></div><div class="h-tip-txt"><b>Doğrudan Düzenleme</b><span>Önizlemede yazı alanına, ad veya ünvan kutusuna tıklayıp doğrudan yazın.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-green"><i class="fa-solid fa-font"></i></div><div class="h-tip-txt"><b>Font Seçimi</b><span>50'den fazla Google Fonts seçeneği mevcuttur. Yazı alanı, ad ve ünvan için ayrı ayrı font seçilebilir.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-yellow"><i class="fa-solid fa-text-height"></i></div><div class="h-tip-txt"><b>Punto & Kalınlık</b><span>Punto değerini girin. Thin / Reg / Bold butonlarıyla kalınlığı ayarlayın.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-purple"><i class="fa-solid fa-align-left"></i></div><div class="h-tip-txt"><b>Hizalama</b><span>Yatay hizalama (Sol / Orta / Sağ) ve dikey hizalama (Üst / Orta / Alt) bağımsız olarak ayarlanabilir.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-cyan"><i class="fa-solid fa-ruler-horizontal"></i></div><div class="h-tip-txt"><b>Satır & Harf Aralığı</b><span>Yazı alanı için satır aralığı ve harf aralığı kaydırıcılarıyla ince ayar yapın.</span></div></div>`
+  },
+  colors: {
+    title: 'Renkler',
+    icon: 'fa-palette',
+    iconClass: 'ic-orange',
+    html: `
+      <div class="hs-title">
+        <div class="hs-title-icon ic-orange"><i class="fa-solid fa-palette"></i></div>
+        <div><h3>Renk Ayarları</h3><p>Panel, bar ve arka plan renkleri</p></div>
+      </div>
+      <div class="h-tip"><div class="h-tip-ic ic-blue"><i class="fa-solid fa-fill-drip"></i></div><div class="h-tip-txt"><b>İçerik Paneli Rengi</b><span>İki renk ve açı ile degrade oluşturun veya "Düz Renk" seçeneğiyle tek renk kullanın.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-red"><i class="fa-solid fa-rectangle-ad"></i></div><div class="h-tip-txt"><b>Ad Bar Rengi</b><span>Ad barı için bağımsız degrade veya düz renk seçin. Bar opaklığı ayrıca kontrol edilebilir.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-green"><i class="fa-solid fa-image"></i></div><div class="h-tip-txt"><b>Fotoğraf Arka Planı</b><span>Fotoğraf yüklenmediğinde görünen arka plan rengini seçin.</span></div></div>
+      <div class="h-highlight" style="margin-top:4px;">
+        <i class="fa-solid fa-lightbulb"></i>
+        <p>Yazı Zemini rengi ve opaklığıyla yazı alanının arkasına yarı saydam bir katman ekleyerek okunabilirliği artırabilirsiniz.</p>
+      </div>`
+  },
+  persons: {
+    title: 'Kişi Kayıtları',
+    icon: 'fa-address-book',
+    iconClass: 'ic-purple',
+    html: `
+      <div class="hs-title">
+        <div class="hs-title-icon ic-purple"><i class="fa-solid fa-address-book"></i></div>
+        <div><h3>Kişi Kayıtları</h3><p>Sağ panelden kişileri yönetin</p></div>
+      </div>
+      <div class="h-tip"><div class="h-tip-ic ic-blue"><i class="fa-solid fa-user-plus"></i></div><div class="h-tip-txt"><b>Yeni Kişi Ekleme</b><span>Sağ paneldeki "Ekle" butonuna basın. Ad Soyad, Ünvan 1 (Kurmanci) ve Ünvan 2 (Zazaki) alanlarını doldurun. Kayıtlar tarayıcıda saklanır.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-green"><i class="fa-solid fa-arrow-up-right-from-square"></i></div><div class="h-tip-txt"><b>Grafiğe Yükleme</b><span>Kişi kartına veya ünvan satırına tıklayın — ad ve ünvan anında grafiğe aktarılır. Birden fazla ünvan varsa istediğinizi seçebilirsiniz.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-yellow"><i class="fa-solid fa-magnifying-glass"></i></div><div class="h-tip-txt"><b>Arama</b><span>Arama kutusuna yazarak ad veya ünvana göre kayıtları filtreleyin.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-cyan"><i class="fa-solid fa-file-excel"></i></div><div class="h-tip-txt"><b>Excel Dışa / İçe Aktarma</b><span>"Excel" ile tüm kayıtları .xlsx olarak indirin. "İçe Aktar" ile Excel/CSV dosyasından toplu kayıt ekleyin. Sütun sırası: Ad Soyad | Ünvan 1 | Ünvan 2</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-purple"><i class="fa-solid fa-cloud-arrow-down"></i></div><div class="h-tip-txt"><b>Yedekleme / Taşıma</b><span>Excel dosyasını başka cihazda "İçe Aktar" ile yükleyerek kayıtları taşıyabilirsiniz. Aynı adlı kayıtlar atlanır.</span></div></div>`
+  },
+  export: {
+    title: 'Dışa Aktarma',
+    icon: 'fa-download',
+    iconClass: 'ic-green',
+    html: `
+      <div class="hs-title">
+        <div class="hs-title-icon ic-green"><i class="fa-solid fa-download"></i></div>
+        <div><h3>Dışa Aktarma</h3><p>Çözünürlük, format ve kalite</p></div>
+      </div>
+      <div class="h-tip"><div class="h-tip-ic ic-blue"><i class="fa-solid fa-photo-film"></i></div><div class="h-tip-txt"><b>Çözünürlük Seçimi</b><span>1920×1080 Full HD, 4K (3840×2160), Instagram Kare (1080×1080), Dikey Story (1080×1920) veya özel boyut seçebilirsiniz.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-green"><i class="fa-solid fa-file-image"></i></div><div class="h-tip-txt"><b>Format</b><span>PNG — kayıpsız, maksimum kalite. JPG — küçük dosya boyutu. WebP — modern tarayıcılar için dengeli format.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-yellow"><i class="fa-solid fa-sliders"></i></div><div class="h-tip-txt"><b>Kalite Ayarı</b><span>JPG ve WebP formatlarında %50–100 arasında kalite ayarı yapılabilir. PNG her zaman maksimum kalitededir.</span></div></div>
+      <div class="h-tip"><div class="h-tip-ic ic-purple"><i class="fa-solid fa-download"></i></div><div class="h-tip-txt"><b>İndirme Süreci</b><span>"Görseli İndir" butonuna basın, dosya adını girin, formatı seçin. Export sırasında önizleme kısa süre gizlenir — bu normaldir.</span></div></div>
+      <div class="h-highlight" style="margin-top:4px;">
+        <i class="fa-solid fa-triangle-exclamation" style="color:#facc15;"></i>
+        <p>background.jpg ile aynı klasörde çalışıyorsanız arka plan export'a otomatik dahil olur. Farklı bir görsel için "Arka Plan Seç" butonunu kullanın.</p>
+      </div>`
+  }
+};
+
+function showHelpPage(key, btn) {
+  const page = HELP_PAGES[key];
+  if (!page) return;
+  // Sidebar buton aktif durumu
+  document.querySelectorAll('.help-topic-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  // Overlay içeriğini güncelle
+  $('hoTitle').textContent = page.title;
+  $('hoBody').innerHTML = page.html;
+  // Overlay'i göster
+  $('helpOverlay').classList.add('on');
+}
+
+function closeHelpOverlay() {
+  $('helpOverlay').classList.remove('on');
+}
+
+function downloadBlob(blob, name) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+}
+
+// ══════════════════════════════════════════
+// AYARLARI TARAYICIDA SAKLA / SIFIRLA
+// ══════════════════════════════════════════
+const SETTINGS_KEY = 'grafik_settings_v1';
+const SKIP_IDS = new Set(['rpSearch','vidStart','vidDur']);
+const BTN_GROUPS = {
+  qw:'[id^="qw"]', nw:'[id^="nw"]', tw:'[id^="tw"]',
+  qa:'[id^="qa-"]', qv:'[id^="qv-"]', fmt:'[id^="fmt"]', nb:'.nb'
+};
+let _restoring = false, _saveT = null;
+
+function settingEls() {
+  return [...document.querySelectorAll('input[id],select[id],textarea[id]')].filter(el => {
+    if (['file','text','search'].includes(el.type)) return false;
+    if (SKIP_IDS.has(el.id) || el.id.startsWith('pkModal')) return false;
+    return true;
+  });
+}
+function collectState() {
+  const st = { v:{}, btn:{}, margins:{...margins} };
+  settingEls().forEach(el => { st.v[el.id] = el.type === 'checkbox' ? el.checked : el.value; });
+  st.layout = ['photo-top','photo-bottom','photo-right'].find(m => card.classList.contains(m)) || 'photo-left';
+  for (const [k, sel] of Object.entries(BTN_GROUPS)) {
+    const a = document.querySelector(sel + '.active');
+    st.btn[k] = a ? a.id : null;
+  }
+  return st;
+}
+function applyState(st) {
+  _restoring = true;
+  try {
+    // 1) Düğme grupları (yerleşim, konum, kalınlık, hizalama, format)
+    const lb = document.querySelector(`button[onclick^="setLayout('${st.layout}'"]`);
+    if (lb) lb.click();
+    Object.values(st.btn || {}).forEach(id => {
+      if (!id) return;
+      const b = document.getElementById(id);
+      if (b) b.click();
+    });
+    // 2) Değerleri yaz
+    const els = settingEls().filter(el => el.id in st.v);
+    els.forEach(el => {
+      if (el.type === 'checkbox') el.checked = !!st.v[el.id];
+      else el.value = st.v[el.id];
+    });
+    // 3) Her kontrolün kendi işleyicisini çalıştır (kenar boşlukları hariç)
+    els.forEach(el => {
+      if (/^slM(Top|Right|Bottom|Left)$/.test(el.id) || el.id === 'cbMarginLink') return;
+      el.dispatchEvent(new Event('input',  { bubbles:true }));
+      el.dispatchEvent(new Event('change', { bubbles:true }));
+    });
+    // 4) Kenar boşlukları (bağlı olsa bile kayıtlı dört değeri aynen uygula)
+    if (st.margins) {
+      Object.assign(margins, st.margins);
+      ['top','right','bottom','left'].forEach(sd => {
+        $('slM' + cap(sd)).value = margins[sd];
+        $('m' + cap(sd) + 'Val').textContent = margins[sd] + 'px';
+      });
+      $('bgFrame').style.padding = `${margins.top}px ${margins.right}px ${margins.bottom}px ${margins.left}px`;
+    }
+  } finally {
+    _restoring = false;
+  }
+}
+function saveSettingsNow() {
+  if (_restoring) return;
+  try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(collectState())); } catch (e) {}
+}
+function scheduleSave() {
+  if (_restoring) return;
+  clearTimeout(_saveT);
+  _saveT = setTimeout(saveSettingsNow, 250);
+}
+['input','change','click'].forEach(ev => document.addEventListener(ev, scheduleSave, true));
+window.addEventListener('beforeunload', saveSettingsNow);
+
+function resetSettings() {
+  if (!confirm('Tüm ayarlar varsayılan değerlere dönsün mü?\n(Yazdığınız metinler, fotoğraf ve video etkilenmez.)')) return;
+  try { localStorage.removeItem(SETTINGS_KEY); } catch (e) {}
+  applyState(DEFAULT_STATE);
+}
+
+// Varsayılanları yakala, sonra kayıtlı son ayarları geri yükle
+const DEFAULT_STATE = collectState();
+try {
+  const raw = localStorage.getItem(SETTINGS_KEY);
+  if (raw) applyState(JSON.parse(raw));
+} catch (e) { console.warn('Ayarlar yüklenemedi:', e); }
+</script>
+<div id="renderBox" style="
+  position:fixed; left:-9999px; top:0; z-index:-1;
+  overflow:hidden; display:block;
+  background-size:cover; background-position:center;
+">
+</div>
+
+</body>
+</html>
